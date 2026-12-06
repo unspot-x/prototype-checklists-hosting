@@ -1,0 +1,177 @@
+/* src/ng-app/shared/components/ung-user-badge/ung-user-badge.component.scss 672c0fe 2026-11-23, :host → ung-user-badge */
+ung-user-badge {
+  display: block;
+  overflow: hidden;
+  width: 100%;
+}
+ung-user-badge .ung-user-badge {
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+  gap: 8px;
+}
+ung-user-badge .ung-user-badge__small .ung-user-badge__avatar {
+  width: 24px;
+  height: 24px;
+  min-width: 24px;
+  min-height: 24px;
+}
+ung-user-badge .ung-user-badge__small .ung-user-badge__avatar .user-avatar-wrapper {
+  width: 24px;
+  height: 24px;
+}
+ung-user-badge .ung-user-badge__small .ung-user-badge__avatar .user-avatar-wrapper img {
+  width: 24px;
+  height: 24px;
+}
+ung-user-badge .ung-user-badge__medium .ung-user-badge__avatar {
+  width: 32px;
+  height: 32px;
+  min-width: 32px;
+  min-height: 32px;
+}
+ung-user-badge .ung-user-badge__medium .ung-user-badge__avatar .user-avatar-wrapper {
+  width: 32px;
+  height: 32px;
+}
+ung-user-badge .ung-user-badge__medium .ung-user-badge__avatar .user-avatar-wrapper img {
+  width: 32px;
+  height: 32px;
+}
+ung-user-badge .ung-user-badge__large .ung-user-badge__avatar {
+  width: 40px;
+  height: 40px;
+  min-width: 40px;
+  min-height: 40px;
+}
+ung-user-badge .ung-user-badge__large .ung-user-badge__avatar .user-avatar-wrapper {
+  width: 40px;
+  height: 40px;
+}
+ung-user-badge .ung-user-badge__large .ung-user-badge__avatar .user-avatar-wrapper img {
+  width: 40px;
+  height: 40px;
+}
+ung-user-badge .ung-user-badge__extra-large {
+  gap: 16px;
+}
+ung-user-badge .ung-user-badge__extra-large .ung-user-badge__avatar {
+  width: 80px;
+  height: 80px;
+  min-width: 80px;
+  min-height: 80px;
+}
+ung-user-badge .ung-user-badge__extra-large .ung-user-badge__avatar .user-avatar-wrapper {
+  width: 80px;
+  height: 80px;
+}
+ung-user-badge .ung-user-badge__extra-large .ung-user-badge__avatar .user-avatar-wrapper img {
+  width: 80px;
+  height: 80px;
+}
+ung-user-badge .ung-user-badge__extra-large .ung-user-badge__name {
+  font-size: 18px;
+}
+ung-user-badge .ung-user-badge__extra-large .ung-user-badge__position,
+ung-user-badge .ung-user-badge__extra-large .ung-user-badge__email,
+ung-user-badge .ung-user-badge__extra-large .ung-user-badge__work-mode {
+  font-size: 14px;
+}
+@media (max-width: 992px) {
+  ung-user-badge .ung-user-badge__extra-large {
+    gap: 12px;
+  }
+  ung-user-badge .ung-user-badge__extra-large .ung-user-badge__name {
+    font-size: 16px;
+  }
+}
+ung-user-badge .ung-user-badge__extra-large .ung-user-badge__name {
+  font-weight: 600;
+}
+ung-user-badge .ung-user-badge__extra-large .ung-user-badge__wrapper {
+  gap: 4px;
+}
+ung-user-badge .ung-user-badge__wrapper {
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+  align-items: stretch;
+  min-width: 0;
+  overflow: hidden;
+}
+ung-user-badge .ung-user-badge__wrapper .skeleton-block {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+ung-user-badge .ung-user-badge__avatar {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  overflow: hidden;
+  border-radius: 50%;
+  background-color: #e4e3e4;
+}
+ung-user-badge .ung-user-badge__avatar > svg-icon {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 16px;
+  height: 16px;
+  background: #B4B4B7;
+}
+ung-user-badge .ung-user-badge__name {
+  font-size: 14px;
+  font-weight: 400;
+  line-height: 20px;
+  display: block;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+ung-user-badge .ung-user-badge__name_link {
+  color: #0050FF;
+  cursor: pointer;
+}
+ung-user-badge .ung-user-badge__position, ung-user-badge .ung-user-badge__email, ung-user-badge .ung-user-badge__work-mode {
+  font-size: 12px;
+  font-weight: 400;
+  line-height: 18px;
+  color: #9F9F9F;
+  display: block;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+ung-user-badge .ung-user-badge__user-removed {
+  font-size: 14px;
+  font-weight: 400;
+  line-height: 20px;
+  color: #9F9F9F;
+}
+ung-user-badge .ung-user-badge__inactive {
+  font-weight: 400;
+  font-size: 12px;
+  line-height: 18px;
+  color: #FF3A52;
+}
+ung-user-badge .ung-user-badge__guest-email {
+  font-size: 14px;
+  font-weight: 400;
+  line-height: 20px;
+  overflow: hidden;
+  display: block;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+ung-user-badge .ung-user-badge__guest-title {
+  color: #9F9F9F;
+  font-size: 12px;
+  font-weight: 400;
+  line-height: 18px;
+  display: block;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}

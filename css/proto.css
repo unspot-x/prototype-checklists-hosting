@@ -1,0 +1,66 @@
+/* Стили прототипа. Две части:
+ * 1) «новое по образцу» — элементы функции, которых нет в продукте; значения взяты из кода (указан источник) или из tokens.css;
+ * 2) служебное — не часть продукта (рамка телефона, плашки-подсказки, позиционирование окна без @angular/cdk). */
+
+/* ---------- 1. Новое по образцу ---------- */
+body { font-family: 'Graphik LCG', Helvetica, Arial, sans-serif; color: #282A32; background: #fff; }
+#app.un-container { max-width: none; width: 100%; padding: 0; }
+/* шапка: .container.header-holder > un-header (src/template/public/index.pug) — un-header не элемент в прототипе, класс тот же */
+.proto-header { display: flex; align-items: center; }
+.proto-avatar { display: inline-flex; align-items: center; justify-content: center; width: 40px; height: 40px; border-radius: 50%; background: #5C96BD; color: #fff; font-size: 14px; font-weight: 600; }
+/* бейдж статуса: как бейджи статусов заявок (service-requests: белый текст, 12/18 600, отступы 4/12, скругление 22) */
+.proto-badge { display: inline-block; padding: 4px 12px; border-radius: 22px; color: #fff; font-size: 12px; line-height: 18px; font-weight: 600; white-space: nowrap; }
+/* страница: поля 64 на компьютере (контейнер «Комнат» / «Заявок»), 16 на телефоне */
+.proto-page { padding: 24px 64px 120px; }
+@media (max-width: 992px) { .proto-page { padding: 16px 16px 120px; } }
+/* неактивные пункты меню — никуда не ведут в прототипе (patterns.md §5) */
+.proto-dead { opacity: .45; pointer-events: none; }
+
+/* ---------- 2. Служебное (не часть продукта) ---------- */
+.proto-desktop-only { }
+.proto-mobile-only { display: none !important; }
+@media (max-width: 992px) {
+  .proto-desktop-only { display: none !important; }
+  .proto-mobile-only { display: block !important; }
+  ung-mobile-bar.proto-mobile-only { display: block !important; position: fixed; left: 0; right: 0; bottom: 0; z-index: 999; }
+}
+.proto-note { margin: 12px 16px; padding: 10px 12px; border: 1px dashed #9F9F9F; border-radius: 8px; background: #FBFBFB; color: #696C75; font-size: 12px; line-height: 16px; }
+.proto-hscroll { overflow-x: auto; }
+@media (max-width: 992px) { .proto-hscroll > .proto-desktop-frame { min-width: 1240px; } .proto-hscroll .proto-desktop-only { display: block !important; } }
+/* окно без @angular/cdk: позиционирование оверлея (в продукте — cdk-overlay) */
+.proto-overlay { position: fixed; inset: 0; z-index: 1000; }
+.proto-backdrop { position: absolute; inset: 0; background: rgba(40, 42, 50, .32); }
+.proto-overlay-wrapper { position: absolute; inset: 0; display: flex; align-items: center; justify-content: center; pointer-events: none; }
+.proto-pane { pointer-events: auto; position: relative; width: calc(100vw - 48px); }
+.proto-pane.un-ng-modal-panel__base { max-width: 704px; }
+.proto-pane.un-ng-modal-panel__minimal { max-width: 310px; }
+/* в un-modal.css сдвиг right: -100% снимает только panel__base; у minimal — нет, и нет отступов шапки и содержимого */
+.proto-pane.un-ng-modal-panel__minimal .un-ng-modal-inner-container { right: 0; opacity: 1; border-radius: 12px; }
+.proto-pane.un-ng-modal-panel__minimal .un-ng-modal-header { padding: 24px 24px 0; margin-bottom: 12px; font-size: 18px; line-height: 26px; }
+.proto-pane.un-ng-modal-panel__minimal .un-ng-modal-content { padding: 0 24px 16px; }
+.proto-pane.un-ng-modal-panel__minimal .un-ng-modal-actions { padding: 16px 24px 24px; }
+.proto-pane.un-ng-modal-panel__side { position: absolute; right: 0; top: 0; bottom: 0; width: 400px; max-width: 400px; }
+.proto-pane.un-ng-modal-panel__side .un-ng-modal-inner-container { right: 0; height: 100%; max-height: none; border-radius: 0; }
+.proto-pane .un-ng-modal-inner-container { max-height: 90vh; }
+.proto-pane .un-ng-modal-component-host { overflow: hidden; display: flex; flex-direction: column; }
+.proto-pane .un-ng-modal-content { overflow-y: auto; }
+.proto-pane .un-ng-modal-header { display: flex; align-items: flex-start; justify-content: space-between; gap: 16px; font-size: 24px; line-height: 34px; font-weight: 600; }
+.proto-close { border: 0; background: none; padding: 4px; cursor: pointer; }
+.proto-pane .un-ng-modal-actions { display: flex; gap: 16px; padding: 16px 40px 40px; border-top: 1px solid #F0F0F0; }
+@media (max-width: 992px) {
+  .proto-overlay-wrapper { align-items: flex-end; }
+  .proto-pane, .proto-pane.un-ng-modal-panel__base, .proto-pane.un-ng-modal-panel__minimal, .proto-pane.un-ng-modal-panel__side { position: relative; width: 100%; max-width: 100%; top: auto; bottom: 0; }
+  .proto-pane .un-ng-modal-inner-container { border-radius: 12px 12px 0 0 !important; max-height: 85vh; }
+  .proto-pane.un-ng-modal-panel__side .un-ng-modal-inner-container { height: auto; }
+  .proto-pane .un-ng-modal-header { font-size: 18px; line-height: 26px; padding: 24px 20px 0; }
+  .proto-pane .un-ng-modal-actions { padding: 16px 20px 32px; }
+}
+.proto-toasts { position: fixed; left: 50%; bottom: 24px; top: auto !important; transform: translateX(-50%); z-index: 1100; display: flex; flex-direction: column; gap: 8px; }
+.proto-toast-icon { flex: none; width: 32px; height: 32px; background: center/contain no-repeat; }
+@media (max-width: 992px) { .proto-toasts { bottom: 96px; } }
+.proto-toast { display: flex; align-items: center; gap: 14px; width: 363px; max-width: calc(100vw - 32px); padding: 24px; border-radius: 16px; background: #282A32; color: #fff; font-size: 14px; line-height: 20px; }
+/* рамка телефона (служебная панель → «Вид: телефон») */
+.proto-phone { position: fixed; inset: 0; z-index: 1500; background: rgba(40, 42, 50, .55); display: flex; align-items: center; justify-content: center; }
+.proto-phone iframe { width: 390px; height: min(844px, calc(100vh - 40px)); border: 10px solid #1D1E21; border-radius: 36px; background: #fff; }
+.proto-phone .proto-phone-close { position: absolute; top: 16px; right: 16px; height: 32px; padding: 0 12px; border: 0; border-radius: 4px; background: #fff; font: 12px 'Graphik LCG', sans-serif; cursor: pointer; }
+html.proto-in-frame .proto-panel { display: none !important; }

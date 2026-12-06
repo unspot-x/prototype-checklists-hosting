@@ -1,0 +1,23 @@
+/* src/ng-app/shared/components/ung-tree-select/ung-tree-select.component.scss 672c0fe 2026-11-23, :host → ung-tree-select */
+ung-tree-select .ung-tree-select__search {
+  margin: 8px 0 24px;
+}
+ung-tree-select .ung-tree-select__search .ung-input-search__clear {
+  background-color: #9F9F9F;
+}
+ung-tree-select .ung-tree-select__collapse {
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+  gap: 16px;
+  margin-bottom: 12px;
+}
+ung-tree-select .ung-tree-select__empty {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  min-height: 224px;
+  padding: 24px 16px 40px;
+  text-align: center;
+}

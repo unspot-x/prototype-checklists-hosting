@@ -1,0 +1,93 @@
+/* src/ng-app/shared/components/ung-mobile-bar/ung-mobile-bar.component.scss 672c0fe 2026-11-23, :host → ung-mobile-bar */
+ung-mobile-bar {
+  position: fixed;
+  bottom: 0;
+  width: 100%;
+  display: block;
+  background: transparent;
+  z-index: 999;
+}
+ung-mobile-bar .ung-mobile-bar {
+  display: block;
+  width: 100%;
+  padding: 16px 12px;
+  background: transparent;
+}
+ung-mobile-bar .ung-mobile-bar__tab-list {
+  --ung-mobile-bar-count: 1;
+  --ung-mobile-bar-active-index: 0;
+  position: relative;
+  display: flex;
+  gap: 4px;
+  padding: 4px;
+  border-radius: 12px;
+  background: var(--brand-color, #282A32);
+  box-shadow: 0 0 12px 0 rgba(0, 0, 0, 0.06);
+}
+ung-mobile-bar .ung-mobile-bar__active-slider {
+  position: absolute;
+  z-index: 0;
+  top: 4px;
+  left: 4px;
+  height: calc(100% - 8px);
+  width: calc((100% - 8px) / var(--ung-mobile-bar-count));
+  border-radius: 8px;
+  background: var(--brand-hover-bg, #000000);
+  transform: translateX(calc(100% * var(--ung-mobile-bar-active-index)));
+  transition: transform 280ms cubic-bezier(0.2, 0.8, 0.2, 1);
+}
+ung-mobile-bar .ung-mobile-bar__active-slider_hidden {
+  opacity: 0;
+}
+ung-mobile-bar .ung-mobile-bar__tab {
+  position: relative;
+  display: flex;
+  align-items: center;
+  flex-direction: column;
+  gap: 4px;
+  text-align: center;
+  z-index: 1;
+  border: 0;
+  width: calc(100% / var(--ung-mobile-bar-count));
+  min-width: 0;
+  background: transparent;
+  border-radius: 8px;
+  padding: 10px 4px;
+  min-height: 56px;
+  font-size: 10px;
+  font-weight: 400;
+  line-height: 14px;
+  color: var(--text-color, #FFFFFF);
+  cursor: pointer;
+  transition: color 200ms ease;
+}
+ung-mobile-bar .ung-mobile-bar__tab-icon {
+  position: relative;
+}
+ung-mobile-bar .ung-mobile-bar__tab-icon svg-icon {
+  display: block;
+  background: var(--text-color, #FFFFFF);
+}
+ung-mobile-bar .ung-mobile-bar__tab-text {
+  display: block;
+  width: 100%;
+  white-space: nowrap;
+}
+ung-mobile-bar .ung-mobile-bar__badge {
+  position: absolute;
+  bottom: 10px;
+  left: 24px;
+  min-width: 16px;
+  height: 16px;
+  border-radius: 999px;
+  padding: 0 4px;
+  background: #FF3A52;
+  color: #FFFFFF;
+  font-size: 10px;
+  line-height: 16px;
+  font-weight: 600;
+  text-align: center;
+  -webkit-box-shadow: 1px 2px 5px -2px #282A32;
+  -moz-box-shadow: 1px 2px 5px -2px #282A32;
+  box-shadow: 1px 2px 5px -2px #282A32;
+}

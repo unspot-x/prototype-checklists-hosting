@@ -1,0 +1,296 @@
+/* src/ng-app/feature/client/service-requests/service-requests.component.scss 672c0fe 2026-11-23, :host → service-requests */
+service-requests {
+  display: block;
+  padding: 40px 64px 0;
+}
+@media screen and (max-width: 992px) {
+  service-requests {
+    padding: 0 20px;
+  }
+}
+service-requests .service-requests {
+  display: flex;
+  flex-direction: column;
+}
+service-requests .service-requests__header {
+  display: flex;
+  width: 100%;
+  justify-content: space-between;
+  margin: 0 0 12px;
+  align-items: center;
+}
+service-requests .service-requests__title {
+  font-weight: 600;
+  font-size: 24px;
+  line-height: 34px;
+  color: #282a32;
+}
+@media screen and (max-width: 992px) {
+  service-requests .service-requests__title {
+    margin: 0 0 16px;
+  }
+}
+service-requests .service-requests__action-wrapper {
+  display: flex;
+  gap: 16px;
+}
+service-requests .service-requests__filters-wrapper {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  margin-bottom: 40px;
+}
+@media screen and (max-width: 992px) {
+  service-requests .service-requests__filters-wrapper {
+    gap: 8px;
+    margin-bottom: 24px;
+  }
+}
+service-requests .service-requests__filters {
+  display: flex;
+  justify-content: space-between;
+  gap: 24px;
+}
+@media screen and (max-width: 992px) {
+  service-requests .service-requests__filters {
+    flex-direction: column;
+    gap: 8px;
+  }
+}
+service-requests .service-requests__filters-row .service-requests__filter {
+  flex: 1 1 0;
+  min-width: 0;
+  max-width: none;
+}
+service-requests .service-requests__filter {
+  flex: 1;
+}
+service-requests .service-requests__filter .ng-value-container {
+  width: calc(100% - 40px);
+}
+service-requests .service-requests__filter .ng-value-container .ng-input {
+  width: 100%;
+}
+service-requests .service-requests__filter .ng-value-container .ng-value {
+  white-space: nowrap !important;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+service-requests .service-requests__filter-compact .un-input-label {
+  margin-bottom: 6px;
+  font-size: 14px;
+  line-height: 20px;
+}
+service-requests .service-requests__filter-icon {
+  display: block;
+  background: #0050FF;
+  margin-right: 12px;
+}
+service-requests .service-requests__user-filter.ng-has-value {
+  padding: 0 16px;
+}
+service-requests .service-requests .ung-table__tbody:hover {
+  background-color: initial;
+}
+service-requests .service-requests__col-created, service-requests .service-requests__col-execution {
+  flex: 0 0 auto;
+  width: 112px;
+  min-width: 96px;
+}
+service-requests .service-requests__col-service {
+  flex: 1 1 0;
+  min-width: 0;
+  max-width: 280px;
+}
+service-requests .service-requests__col-service .ung-table__content {
+  display: block;
+  white-space: nowrap !important;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+service-requests .service-requests__col-place {
+  flex: 1 1 0;
+  min-width: 0;
+  max-width: 180px;
+}
+service-requests .service-requests__col-place .ung-table__content {
+  white-space: nowrap !important;
+  overflow: hidden;
+}
+service-requests .service-requests__col-place .service-requests__room-name,
+service-requests .service-requests__col-place .service-requests__room-parent {
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+service-requests .service-requests__col-initiator, service-requests .service-requests__col-provider {
+  flex: 1 1 0;
+  min-width: 0;
+}
+service-requests .service-requests__col-initiator .ung-table__content,
+service-requests .service-requests__col-initiator .ung-user-badge__user-removed, service-requests .service-requests__col-provider .ung-table__content,
+service-requests .service-requests__col-provider .ung-user-badge__user-removed {
+  display: block;
+  white-space: nowrap !important;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+service-requests .service-requests__col-status {
+  flex: 0 0 auto;
+  width: 120px;
+}
+service-requests .service-requests__col-action {
+  flex: 0 0 auto;
+  width: 44px;
+}
+service-requests .service-requests .un-link-primary {
+  font-size: 14px;
+  font-weight: 400;
+  line-height: 20px;
+  color: #0050FF;
+  cursor: pointer;
+}
+service-requests .service-requests__status-badge {
+  font-size: 12px;
+  font-weight: 600;
+  line-height: 18px;
+  color: #FFFFFF;
+  padding: 4px 12px;
+  border-radius: 90px;
+  width: max-content;
+}
+service-requests .service-requests__status-badge_orange {
+  background-color: #FFA048;
+}
+service-requests .service-requests__status-badge_green {
+  background-color: #55AA68;
+}
+service-requests .service-requests__status-badge_red {
+  background-color: #FF6D7F;
+}
+service-requests .service-requests__status-badge_gray {
+  background-color: #CBCBCD;
+}
+@media (max-width: 992px) {
+  service-requests .service-requests__mobile-action {
+    padding: 12px 0;
+  }
+}
+service-requests .service-requests__action-icon {
+  width: 44px;
+  height: 44px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 4px;
+}
+service-requests .service-requests__action-icon svg-icon {
+  width: 16px;
+  height: 16px;
+  background-color: #0050FF;
+}
+service-requests .service-requests__action-icon:hover {
+  cursor: pointer;
+  background-color: #F6F8FF;
+}
+service-requests .service-requests__datetime-stack {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: flex-start;
+  gap: 2px;
+}
+service-requests .service-requests__datetime-mobile {
+  width: 100%;
+  font-weight: 400;
+  font-size: 14px;
+  line-height: 20px;
+  word-break: break-word;
+}
+service-requests .service-requests__datetime-mobile-muted {
+  color: #9F9F9F;
+}
+service-requests .service-requests__datetime-primary {
+  font-weight: 400;
+  font-size: 12px;
+  line-height: 18px;
+  color: #9F9F9F;
+}
+service-requests .service-requests__datetime-time {
+  font-weight: 400;
+  font-size: 14px;
+  line-height: 20px;
+}
+service-requests .service-requests__service_gray {
+  color: #9F9F9F;
+}
+service-requests .service-requests__muted {
+  color: #9F9F9F;
+  font-size: 14px;
+  line-height: 20px;
+  display: block;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  min-width: 0;
+}
+service-requests .service-requests__date, service-requests .service-requests__room-parent {
+  font-weight: 400;
+  font-size: 12px;
+  line-height: 18px;
+  color: #9F9F9F;
+}
+service-requests .service-requests__place-cell {
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+  min-width: 0;
+}
+service-requests .service-requests__time {
+  font-weight: 400;
+  font-size: 14px;
+  line-height: 20px;
+}
+service-requests .service-requests__time_gray {
+  color: #9F9F9F;
+}
+service-requests .service-requests__room-removed, service-requests .service-requests__event-removed {
+  color: #9F9F9F;
+}
+service-requests .service-requests .ung-table__row:hover {
+  background-color: initial;
+}
+@media screen and (max-width: 992px) {
+  service-requests .service-requests__col-created, service-requests .service-requests__col-execution, service-requests .service-requests__col-service, service-requests .service-requests__col-place, service-requests .service-requests__col-initiator, service-requests .service-requests__col-provider, service-requests .service-requests__col-status, service-requests .service-requests__col-action {
+    flex: 0 0 auto;
+    width: 100%;
+    max-width: none;
+    min-width: 0;
+    min-height: 0;
+  }
+}
+service-requests .service-requests__table {
+  overflow-x: hidden;
+  overscroll-behavior-x: none;
+}
+service-requests .service-requests__table ung-table {
+  margin-bottom: 40px;
+}
+service-requests .service-requests__table > ung-table {
+  min-width: 0;
+  width: 100%;
+  max-width: 100%;
+}
+@media (max-width: 992px) {
+  service-requests .service-requests__table.ung-table__load-more {
+    overflow-x: hidden;
+    overscroll-behavior-x: none;
+  }
+  service-requests .service-requests__table.ung-table__load-more > ung-table {
+    min-width: 0;
+    width: 100%;
+    max-width: 100%;
+    margin-bottom: 0;
+  }
+  service-requests .service-requests__table.ung-table__load-more > ung-table .service-requests__mobile-action {
+    width: 100%;
+  }
+}

@@ -1,0 +1,6 @@
+/* src/ng-app/feature/admin/resource-services/components/conflict-resource-service-modal/conflict-resource-service-modal.component.scss 672c0fe 2026-11-23, :host → conflict-resource-service-modal */
+conflict-resource-service-modal .conflict-resource-service-modal__text {
+  font-weight: 400;
+  font-size: 14px;
+  line-height: 20px;
+}

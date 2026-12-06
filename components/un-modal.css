@@ -1,0 +1,358 @@
+/* src/ng-app/shared/components/un-modal/un-modal.scss 672c0fe 2026-11-23 */
+un-modal-container {
+  width: 100%;
+  outline: none;
+}
+un-modal-container .scroll-shadow {
+  height: 3px;
+  pointer-events: none;
+  transition: opacity 0.3s ease;
+  z-index: 1;
+  opacity: 0;
+}
+un-modal-container .scroll-shadow.top {
+  top: 0;
+  background: linear-gradient(rgba(0, 21, 66, 0.08), rgba(0, 0, 0, 0));
+}
+un-modal-container .scroll-shadow.bottom {
+  bottom: 0;
+  background: linear-gradient(rgba(0, 0, 0, 0), rgba(0, 21, 66, 0.08));
+}
+un-modal-container .scroll-container {
+  position: relative;
+  overflow: hidden;
+}
+un-modal-container .top-sentinel, un-modal-container .bottom-sentinel {
+  height: 1px;
+  pointer-events: none;
+}
+un-modal-container .top-sentinel {
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+}
+un-modal-container [ung-scroll-shadow] {
+  height: 100%;
+  overflow-y: auto;
+  position: relative;
+  -webkit-overflow-scrolling: touch; /* iOS momentum scroll */
+}
+
+.un-ng-modal-inner-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: space-around;
+  box-sizing: border-box;
+  width: 100%;
+  height: 100%;
+  position: relative;
+  background: white;
+  border: 1px solid rgba(40, 42, 50, 0.3);
+  overflow: auto;
+  opacity: 0;
+  right: -100%;
+}
+
+.un-ng-modal-component-host {
+  width: 100%;
+  flex-grow: 1;
+  display: flex;
+  flex-direction: column;
+  margin: 0;
+}
+
+.ung-modal-fit-content .un-ng-modal-inner-container {
+  height: auto;
+  max-height: 90vh;
+  justify-content: flex-start;
+  overflow: hidden;
+}
+.ung-modal-fit-content .un-ng-modal-inner-container > .un-ng-modal-component-host {
+  flex-grow: 0;
+}
+.ung-modal-fit-content .un-ng-modal-inner-container .un-ng-modal-content {
+  max-height: none;
+}
+
+.un-ng-modal-panel__side {
+  height: 100%;
+  max-width: 400px !important;
+  width: 100%;
+}
+.un-ng-modal-panel__side un-ng-modal-header .un-ng-modal-header {
+  font-size: 24px;
+}
+.un-ng-modal-panel__side .un-ng-modal-inner-container {
+  opacity: 1;
+  right: -100%;
+  width: 100%;
+  transition: right ease var(--un-ng-modal-transition-duration, 0ms);
+  padding: 40px 0 16px;
+}
+.un-ng-modal-panel__side .un-ng-modal-content {
+  padding: 0 32px;
+}
+.un-ng-modal-panel__side .un-ng-modal-content__reset-padding {
+  padding: 0;
+}
+@media (max-width: 992px) {
+  .un-ng-modal-panel__side .un-ng-modal-content {
+    padding: 0 20px;
+  }
+}
+.un-ng-modal-panel__side .un-ng-modal-header {
+  padding: 0 32px;
+}
+@media (max-width: 992px) {
+  .un-ng-modal-panel__side .un-ng-modal-header {
+    padding: 0 20px;
+  }
+}
+.un-ng-modal-panel__side .un-ng-modal-actions {
+  padding: 24px 32px 0;
+}
+@media (max-width: 992px) {
+  .un-ng-modal-panel__side .un-ng-modal-actions {
+    padding: 16px 20px 0;
+  }
+}
+.un-ng-modal-panel__side .un-ng-modal__open .un-ng-modal-inner-container {
+  right: 0;
+  transform: none;
+}
+.un-ng-modal-panel__side .un-ng-modal__closing .un-ng-modal-inner-container {
+  transition: right ease var(--un-ng-modal-transition-duration, 0ms);
+}
+.un-ng-modal-panel__side .un-ng-modal-component-host {
+  height: 100%;
+  max-height: 100%;
+}
+@media (max-width: 992px) {
+  .un-ng-modal-panel__side {
+    bottom: 0;
+    position: absolute !important;
+    width: 100%;
+    max-width: 100% !important;
+    max-height: 100vh !important;
+  }
+  .un-ng-modal-panel__side .un-ng-modal-inner-container {
+    max-width: 100%;
+    right: -100%;
+    opacity: 1;
+    transition: right ease var(--un-ng-modal-transition-duration, 0ms);
+    padding: 24px 0 32px 0;
+  }
+  .un-ng-modal-panel__side .un-ng-modal__open, .un-ng-modal-panel__side .un-ng-modal__closing {
+    width: 100%;
+  }
+  .un-ng-modal-panel__side .un-ng-modal__open .un-ng-modal-inner-container {
+    right: 0;
+  }
+  .un-ng-modal-panel__side .un-ng-modal__closing .un-ng-modal-inner-container {
+    transition: right 75ms ease;
+  }
+}
+
+.cdk-overlay-pane.un-ng-modal-panel__base {
+  max-width: 704px;
+}
+@media screen and (max-width: 992px) {
+  .cdk-overlay-pane.un-ng-modal-panel__base {
+    max-width: 100%;
+  }
+}
+
+.cdk-overlay-pane.un-ng-modal-panel__minimal {
+  max-width: 310px;
+}
+@media screen and (max-width: 992px) {
+  .cdk-overlay-pane.un-ng-modal-panel__minimal {
+    max-width: 100%;
+  }
+}
+
+.cdk-overlay-pane.un-ng-modal-panel__base:has(un-ng-confirmation-modal) .un-ng-modal-header {
+  line-height: 48px;
+}
+.cdk-overlay-pane.un-ng-modal-panel__base:has(un-ng-confirmation-modal) .un-ng-modal-header .un-ng-modal-header-title {
+  width: auto;
+}
+
+.un-ng-modal-panel__base {
+  width: 100%;
+}
+.un-ng-modal-panel__base .un-ng-modal-inner-container {
+  opacity: 0;
+  right: unset;
+  max-width: 704px;
+  transition: opacity linear var(--un-ng-modal-transition-duration, 0ms);
+  border-radius: 12px;
+}
+.un-ng-modal-panel__base .un-ng-modal-inner-container .un-ng-modal-component-host {
+  max-height: 90vh;
+}
+.un-ng-modal-panel__base .un-ng-modal-inner-container .un-ng-modal-component-host .un-ng-modal-header {
+  padding: 40px 40px 0;
+  margin-bottom: 16px;
+}
+@media screen and (max-width: 992px) {
+  .un-ng-modal-panel__base .un-ng-modal-inner-container .un-ng-modal-component-host .un-ng-modal-header {
+    padding: 24px 20px 0;
+  }
+}
+.un-ng-modal-panel__base .un-ng-modal-inner-container .un-ng-modal-component-host .un-ng-modal-content {
+  max-height: 100%;
+  padding: 0 40px 40px;
+}
+.un-ng-modal-panel__base .un-ng-modal-inner-container .un-ng-modal-component-host .un-ng-modal-content__reset-padding {
+  padding: 0;
+}
+@media screen and (max-width: 992px) {
+  .un-ng-modal-panel__base .un-ng-modal-inner-container .un-ng-modal-component-host .un-ng-modal-content {
+    padding: 0 20px 32px;
+  }
+}
+.un-ng-modal-panel__base .un-ng-modal-inner-container .un-ng-modal-component-host:has(.un-ng-modal-actions) .un-ng-modal-content {
+  padding: 0 40px 16px;
+}
+.un-ng-modal-panel__base .un-ng-modal-inner-container .un-ng-modal-component-host:has(.un-ng-modal-actions) .un-ng-modal-content__reset-padding {
+  padding: 0;
+}
+@media screen and (max-width: 992px) {
+  .un-ng-modal-panel__base .un-ng-modal-inner-container .un-ng-modal-component-host:has(.un-ng-modal-actions) .un-ng-modal-content {
+    padding: 0 20px 16px;
+  }
+}
+.un-ng-modal-panel__base .un-ng-modal-inner-container .un-ng-modal-component-host:has(.un-ng-modal-actions) .un-ng-modal-actions {
+  padding: 0 40px 40px;
+  margin-top: 24px;
+}
+@media screen and (max-width: 992px) {
+  .un-ng-modal-panel__base .un-ng-modal-inner-container .un-ng-modal-component-host:has(.un-ng-modal-actions) .un-ng-modal-actions {
+    padding: 0 20px 32px;
+  }
+}
+.un-ng-modal-panel__base .un-ng-modal__open {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.un-ng-modal-panel__base .un-ng-modal__open .un-ng-modal-inner-container {
+  opacity: 1;
+}
+.un-ng-modal-panel__base .un-ng-modal__closing {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.un-ng-modal-panel__base .un-ng-modal__closing .un-ng-modal-inner-container {
+  transition: opacity linear var(--un-ng-modal-transition-duration, 0ms);
+}
+@media screen and (max-width: 992px) {
+  .un-ng-modal-panel__base {
+    bottom: 0;
+    position: absolute !important;
+  }
+  .un-ng-modal-panel__base .un-ng-modal-component-host {
+    max-height: 85vh;
+  }
+  .un-ng-modal-panel__base .un-ng-modal-inner-container {
+    max-width: 100%;
+    bottom: -100%;
+    opacity: 1;
+    transition: bottom ease var(--un-ng-modal-transition-duration, 0ms);
+    border-radius: 12px 12px 0 0;
+  }
+  .un-ng-modal-panel__base .un-ng-modal__open .un-ng-modal-inner-container {
+    bottom: 0;
+  }
+  .un-ng-modal-panel__base .un-ng-modal__closing .un-ng-modal-inner-container {
+    transition: bottom 75ms ease;
+  }
+}
+
+.un-ng-modal-panel__base.un-ng-modal-panel__minimal .un-ng-modal-inner-container .un-ng-modal-component-host .un-ng-modal-header {
+  font-size: 18px;
+  font-weight: 600;
+  line-height: 26px;
+  padding: 16px 16px 0;
+  margin-bottom: 16px;
+}
+@media screen and (max-width: 992px) {
+  .un-ng-modal-panel__base.un-ng-modal-panel__minimal .un-ng-modal-inner-container .un-ng-modal-component-host .un-ng-modal-header {
+    padding: 24px 20px 0;
+  }
+}
+.un-ng-modal-panel__base.un-ng-modal-panel__minimal .un-ng-modal-inner-container .un-ng-modal-component-host .un-ng-modal-content {
+  padding: 0 16px 16px;
+}
+.un-ng-modal-panel__base.un-ng-modal-panel__minimal .un-ng-modal-inner-container .un-ng-modal-component-host .un-ng-modal-content__reset-padding {
+  padding: 0;
+}
+@media screen and (max-width: 992px) {
+  .un-ng-modal-panel__base.un-ng-modal-panel__minimal .un-ng-modal-inner-container .un-ng-modal-component-host .un-ng-modal-content {
+    padding: 0 16px 20px;
+  }
+}
+
+.un-ng-modal-content {
+  display: block;
+  flex-grow: 1;
+  box-sizing: border-box;
+  margin: 0;
+  overflow: auto;
+}
+.un-ng-modal-content__reset-padding {
+  padding: 0;
+}
+
+.un-ng-modal-header {
+  display: flex;
+  margin-bottom: 14px;
+  font-size: 34px;
+  font-weight: 600;
+  align-items: center;
+  justify-content: space-between;
+}
+.un-ng-modal-header > ung-close-btn {
+  align-self: flex-start;
+}
+.un-ng-modal-header .un-ng-modal-header-title {
+  display: flex;
+  align-items: center;
+  width: calc(100% - 34px);
+}
+@media screen and (max-width: 992px) {
+  .un-ng-modal-header {
+    font-size: 18px;
+  }
+}
+
+.un-ng-modal-actions {
+  display: flex;
+  justify-content: space-between;
+  gap: 24px;
+  margin-top: auto;
+}
+@media screen and (max-width: 992px) {
+  .un-ng-modal-actions {
+    gap: 16px;
+  }
+}
+
+.cdk-overlay-container {
+  z-index: 10003;
+}
+
+.ung-global-modal-search .un-ng-modal-inner-container .un-ng-modal-component-host .un-ng-modal-content {
+  padding: 16px 0;
+}
+.ung-global-modal-search .un-ng-modal-inner-container .un-ng-modal-component-host .un-ng-modal-content__reset-padding {
+  padding: 0;
+}
+
+.ung-service-request-object-select-modal .un-ng-modal-inner-container .un-ng-modal-component-host {
+  max-height: none;
+}

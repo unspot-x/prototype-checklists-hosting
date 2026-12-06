@@ -1,0 +1,78 @@
+/* src/ng-app/shared/components/ung-week-day-selector/ung-week-day-selector.component.scss 672c0fe 2026-11-23, :host → ung-week-day-selector */
+.ung-week-day-selector {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-size: 14px;
+  gap: 6px;
+  margin: 0;
+  position: relative;
+}
+.ung-week-day-selector__label {
+  font-size: 14px;
+}
+.ung-week-day-selector__one-day {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-width: 44px;
+  min-height: 40px;
+  font-size: 14px;
+  padding: 6px;
+  border-radius: 4px;
+  color: #282A32;
+  background: #E9F0FD;
+  cursor: pointer;
+  transition: background 0.3s ease, color 0.3s ease;
+}
+.ung-week-day-selector__one-day .lock {
+  pointer-events: all;
+  cursor: pointer;
+  display: flex;
+}
+@media (hover: hover) {
+  .ung-week-day-selector__one-day:hover:not(.disable) {
+    background: #CFDEFF;
+  }
+}
+.ung-week-day-selector__one-day_active {
+  color: #FFFFFF;
+  background: #0050FF;
+}
+@media (hover: hover) {
+  .ung-week-day-selector__one-day_active:hover:not(.disable) {
+    background: #4E85FF;
+  }
+}
+.ung-week-day-selector .disable {
+  background: #B4B4B7;
+  opacity: 0.3;
+  cursor: not-allowed;
+}
+.ung-week-day-selector .lock-block {
+  background: #F7F7F7;
+}
+.ung-week-day-selector .conflict {
+  background: #F0F0F0;
+  color: #9F9F9F;
+}
+@media (hover: hover) {
+  .ung-week-day-selector .conflict:hover:not(.disable) {
+    background: #E4E3E3;
+    color: #9F9F9F;
+  }
+}
+.ung-week-day-selector .ng-invalid {
+  border: 1px solid #FF3A52;
+}
+.ung-week-day-selector .tooltip-custom-content {
+  white-space: normal;
+}
+
+.lock-tooltip {
+  z-index: 10003;
+}
+
+.weekday-error {
+  position: absolute;
+}

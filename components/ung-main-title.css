@@ -1,0 +1,71 @@
+/* src/ng-app/shared/components/ung-main-title/ung-main-title.component.scss 672c0fe 2026-11-23, :host → ung-main-title */
+ung-main-title .main-title-sentinel {
+  display: none;
+}
+@media (max-width: 992px) {
+  ung-main-title .main-title-sentinel {
+    display: block;
+    height: 1px;
+    background: #FFFFFF;
+    width: 100%;
+  }
+}
+ung-main-title .main-title {
+  color: #282A32;
+  font-weight: 600;
+  font-size: 40px;
+  line-height: 48px;
+}
+ung-main-title .main-title__shadow {
+  display: none;
+}
+ung-main-title .main-title__inner {
+  font-weight: 600;
+  font-size: 40px;
+  line-height: 48px;
+  padding: 24px 0;
+  margin: 0;
+  min-height: 104px;
+}
+@media (max-width: 992px) {
+  ung-main-title .main-title {
+    font-weight: 600;
+    font-size: 24px;
+    line-height: 34px;
+    position: sticky;
+    top: 0;
+    z-index: 10;
+    width: 100%;
+    background: #FFFFFF;
+  }
+  ung-main-title .main-title__shadow {
+    content: "";
+    display: block;
+    width: calc(100% + 60px);
+    background: linear-gradient(rgba(0, 21, 66, 0.08), rgba(0, 0, 0, 0));
+    height: 3px;
+    pointer-events: none;
+    transition: opacity 0.3s ease;
+    z-index: 1;
+    position: relative;
+    top: 3px;
+    left: -30px;
+    opacity: 0;
+  }
+  ung-main-title .main-title__shadow.is-stuck {
+    opacity: 1;
+  }
+  ung-main-title .main-title__inner {
+    min-height: initial;
+    font-size: 24px;
+    font-style: normal;
+    font-weight: 600;
+    line-height: 34px;
+    background: #FFFFFF;
+    width: 100%;
+    padding: 0 0 14px;
+    box-sizing: border-box;
+    display: flex;
+    align-items: flex-end;
+  }
+}

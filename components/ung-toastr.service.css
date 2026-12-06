@@ -1,0 +1,65 @@
+/* src/ng-app/shared/components/ung-toastr/ung-toastr.service.scss 672c0fe 2026-11-23 */
+#toast-container {
+  width: initial;
+  height: fit-content;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  align-items: flex-end;
+}
+@media screen and (max-width: 660px) {
+  #toast-container {
+    width: 100%;
+    align-items: center;
+    right: 0;
+  }
+}
+#toast-container .ung-toastr {
+  width: 363px;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+  align-items: flex-start;
+  background-color: #282A32;
+  border-radius: 16px;
+  padding: 24px 24px 24px 70px;
+  background-position: 24px center;
+}
+#toast-container .ung-toastr__title {
+  font-size: 18px;
+  font-weight: 600;
+  line-height: 26px;
+}
+#toast-container .ung-toastr__message {
+  font-size: 14px;
+  font-weight: 400;
+  line-height: 20px;
+}
+#toast-container .ung-toastr__error {
+  background-image: url("img/ng-icons/toaster/toastr-error.svg");
+}
+#toast-container .ung-toastr__error .ung-toastr__title {
+  color: #FF3A52;
+}
+#toast-container .ung-toastr__info {
+  background-image: none;
+}
+#toast-container .ung-toastr__info .ung-toastr__title {
+  color: #9CBBFF;
+}
+#toast-container .ung-toastr__warning {
+  background-image: url("img/ng-icons/toaster/toastr-warning.svg");
+}
+#toast-container .ung-toastr__warning .ung-toastr__title {
+  color: #FFA048;
+}
+#toast-container .ung-toastr__success {
+  background-image: url("img/ng-icons/toaster/toastr-success.svg");
+}
+#toast-container .ung-toastr__success .ung-toastr__title {
+  color: #55AA68;
+}
+#toast-container .ung-toastr[style*="opacity: 0"] {
+  pointer-events: none !important;
+  display: none !important;
+}

@@ -1,0 +1,155 @@
+/* tokens.css — переменные scss из frontend-angularjs 672c0fe 2026-11-23; имя --x = $x в коде */
+:root {
+  --primary-color: #0050FF; /* src/scss/global/_colors.scss:1 */
+  --hover-color: #4E85FF; /* src/scss/global/_colors.scss:2 */
+  --hover-color-gray: #E4E3E3; /* src/scss/global/_colors.scss:3 */
+  --secondary-hover-color: #E9F0FD; /* src/scss/global/_colors.scss:4 */
+  --press-color: #0045DD; /* src/scss/global/_colors.scss:5 */
+  --secondary-color: #B4B4B7; /* src/scss/global/_colors.scss:6 */
+  --disabled-color: #e4e3e4; /* src/scss/global/_colors.scss:7 */
+  --disabled-input-color: #F7F7F8; /* src/scss/global/_colors.scss:8 */
+  --success-color: #55AA68; /* src/scss/global/_colors.scss:9 */
+  --success-hover-color: #78C287; /* src/scss/global/_colors.scss:10 */
+  --success-press-color: #449155; /* src/scss/global/_colors.scss:11 */
+  --success-background-color: #DDEEE1; /* src/scss/global/_colors.scss:12 */
+  --success-background-color-hover: #EEF7F0; /* src/scss/global/_colors.scss:13 */
+  --warning-color: #FF3A52; /* src/scss/global/_colors.scss:14 */
+  --warning-hover-color: #FF6D7F; /* src/scss/global/_colors.scss:15 */
+  --warning-press-color: #D22A3F; /* src/scss/global/_colors.scss:16 */
+  --warning-background-color-hover: #FFDBC3; /* src/scss/global/_colors.scss:17 */
+  --warning-background-color: #FFEBEE; /* src/scss/global/_colors.scss:18 */
+  --warning-yellow-color: #FFA048; /* src/scss/global/_colors.scss:19 */
+  --warning-yellow-color-hover: #FFA047; /* src/scss/global/_colors.scss:20 */
+  --warning-yellow-color-pressed: #FF8514; /* src/scss/global/_colors.scss:21 */
+  --warning-yellow-background: #FFECDA; /* src/scss/global/_colors.scss:22 */
+  --secondary-warning-yellow-background: #FFF5ED; /* src/scss/global/_colors.scss:23 */
+  --warning-snow-color: #FFF4F4; /* src/scss/global/_colors.scss:24 */
+  --warning-pink-color: #FFE3E3; /* src/scss/global/_colors.scss:25 */
+  --default-white: #FFFFFF; /* src/scss/global/_colors.scss:26 */
+  --default-black: #000000; /* src/scss/global/_colors.scss:27 */
+  --secondary-background-color: #FBFBFB; /* src/scss/global/_colors.scss:28 */
+  --tertiary-color: #9CBBFF; /* src/scss/global/_colors.scss:29 */
+  --time-cell-color: #CFDEFF; /* src/scss/global/_colors.scss:30 */
+  --hover-time-cell-color: #B3CBFF; /* src/scss/global/_colors.scss:31 */
+  --primary-text-color: #282A32; /* src/scss/global/_colors.scss:33 */
+  --secondary-text-color: #9F9F9F; /* src/scss/global/_colors.scss:34 */
+  --secondary-border-color: #CBCBCD; /* src/scss/global/_colors.scss:35 */
+  --tertiary-text-color: #D7D7D7; /* src/scss/global/_colors.scss:36 */
+  --placeholder-text-color: rgba(40,42,50, .35); /* src/scss/global/_colors.scss:37 */
+  --card-background: #F6F8FF; /* src/scss/global/_colors.scss:38 */
+  --delimiter-line-color: #F7F7F7; /* src/scss/global/_colors.scss:39 */
+  --icon-background: #EDEEEF; /* src/scss/global/_colors.scss:40 */
+  --textarea-border-color: #DADADA; /* src/scss/global/_colors.scss:41 */
+  --modal-border-color: #F0F0F0; /* src/scss/global/_colors.scss:42 */
+  --modal-box-shadow-color: rgba(0,21,66, .08); /* src/scss/global/_colors.scss:43 */
+  --default-green-office-color: #A9DFBF; /* src/scss/global/_colors.scss:45 */
+  --green-office-color: #379A58; /* src/scss/global/_colors.scss:46 */
+  --light-green-office-color: #95E75A; /* src/scss/global/_colors.scss:47 */
+  --in-office-default: #A9DFBF; /* src/scss/global/_colors.scss:49 */
+  --in-office-green-darken: #95E75A; /* src/scss/global/_colors.scss:50 */
+  --in-office-green-dark: #379A58; /* src/scss/global/_colors.scss:51 */
+  --not-working-orange: #FFC1B3; /* src/scss/global/_colors.scss:52 */
+  --not-working-yellow: #FFE7B3; /* src/scss/global/_colors.scss:53 */
+  --not-working-grey: #DCE0EF; /* src/scss/global/_colors.scss:54 */
+  --remote-blue: #B3CBFF; /* src/scss/global/_colors.scss:55 */
+  --remote-pink: #FFB3F1; /* src/scss/global/_colors.scss:56 */
+  --remote-violette: #C7B3FF; /* src/scss/global/_colors.scss:57 */
+  --disabled-assign-status: #E9F0FD; /* src/scss/global/_colors.scss:58 */
+  --assigned-desk-color: #3A4867; /* src/scss/global/_colors.scss:59 */
+  --ripple-effect-secondary-outline: #CBCBCD; /* src/scss/global/_colors.scss:61 */
+  --ripple-effect-warning-outline: #FFA3AD; /* src/scss/global/_colors.scss:62 */
+  --ripple-effect-yellow-outline: #FFD8B3; /* src/scss/global/_colors.scss:63 */
+  --focus-ring: #94B5FF; /* src/scss/global/_colors.scss:65 */
+  --transition-fast: .1s; /* src/scss/components/_variables.scss:7 */
+  --transition-medium: .2s; /* src/scss/components/_variables.scss:8 */
+  --transition-slow: .4s; /* src/scss/components/_variables.scss:9 */
+  --mobile-screen: 320px; /* src/scss/components/_variables.scss:13 */
+  --mobile-screen-up: 321px; /* src/scss/components/_variables.scss:14 */
+  --mobile-iphone-450-down: 450px; /* src/scss/components/_variables.scss:15 */
+  --small-screen-up: 601px; /* src/scss/components/_variables.scss:16 */
+  --medium-screen-up: 993px; /* src/scss/components/_variables.scss:17 */
+  --large-screen: 1200px; /* src/scss/components/_variables.scss:18 */
+  --large-screen-up: 1201px; /* src/scss/components/_variables.scss:19 */
+  --great-screen-up: 1441px; /* src/scss/components/_variables.scss:20 */
+  --small-screen: 600px; /* src/scss/components/_variables.scss:21 */
+  --medium-screen: 992px; /* src/scss/components/_variables.scss:22 */
+  --large-screen: 1200px; /* src/scss/components/_variables.scss:23 */
+  --great-screen: 1440px; /* src/scss/components/_variables.scss:24 */
+  --num-cols: 12; /* src/scss/components/_variables.scss:41 */
+  --gutter-width: 2.2rem; /* src/scss/components/_variables.scss:42 */
+  --secondary-color: #074ce9; /* src/scss/components/_variables.scss:49 */
+  --success-color: #074ce9; /* src/scss/components/_variables.scss:50 */
+  --error-color: #FF3A52; /* src/scss/components/_variables.scss:51 */
+  --helper-color: #F2994A; /* src/scss/components/_variables.scss:52 */
+  --black: #282A32; /* src/scss/components/_variables.scss:53 */
+  --desk-color: #3A4867; /* src/scss/components/_variables.scss:54 */
+  --desk-free-color: #59C657; /* src/scss/components/_variables.scss:55 */
+  --desk-reserved-color: #E4E3E4; /* src/scss/components/_variables.scss:56 */
+  --input-height: 3.5rem; /* src/scss/components/_variables.scss:59 */
+  --input-height-mobile: 3.5rem; /* src/scss/components/_variables.scss:60 */
+  --input-border-color: colorVariables.getColor("grey", "base"); /* src/scss/components/_variables.scss:61 */
+  --input-background: #fff; /* src/scss/components/_variables.scss:63 */
+  --input-pending-color: rgba(242,153,74, 1); /* src/scss/components/_variables.scss:65 */
+  --input-font-size: 14px; /* src/scss/components/_variables.scss:68 */
+  --input-font-size-mobile: 14px; /* src/scss/components/_variables.scss:69 */
+  --input-font: 'Graphik LCG', Helvetica, Arial, sans-serif; /* src/scss/components/_variables.scss:70 */
+  --input-margin-bottom: 8px; /* src/scss/components/_variables.scss:71 */
+  --input-padding: 20px 10px; /* src/scss/components/_variables.scss:73 */
+  --input-text-color: rgba(40,42,50, 1); /* src/scss/components/_variables.scss:74 */
+  --input-label-color: colorVariables.getColor('grey', 'darken-4'); /* src/scss/components/_variables.scss:75 */
+  --label-font-size: .8rem; /* src/scss/components/_variables.scss:76 */
+  --input-disabled-color: rgba(40,42,50, .35); /* src/scss/components/_variables.scss:77 */
+  --input-disabled-solid-color: #949494; /* src/scss/components/_variables.scss:78 */
+  --input-icon-size: 2rem; /* src/scss/components/_variables.scss:81 */
+  --placeholder-text-color: rgba(40,42,50, .35); /* src/scss/components/_variables.scss:82 */
+  --table-row-hover: rgba(0,80,255, .05); /* src/scss/components/_variables.scss:83 */
+  --hr-color: rgba(232,232,232, 1); /* src/scss/components/_variables.scss:84 */
+  --placeholder-disabled-color: rgba(40,42,50, .35); /* src/scss/components/_variables.scss:85 */
+  --radio-empty-color: colorVariables.getColor('blue', 'base'); /* src/scss/components/_variables.scss:86 */
+  --radio-fill-color: colorVariables.getColor('blue', 'base'); /* src/scss/components/_variables.scss:87 */
+  --radio-border: 1px solid colorVariables.getColor('blue', 'base'); /* src/scss/components/_variables.scss:88 */
+  --selected-room-bg: #FAFBFC; /* src/scss/components/_variables.scss:89 */
+  --selected-room-bg-hover: #E1EBFF; /* src/scss/components/_variables.scss:90 */
+  --selected-background: #F2F6FF; /* src/scss/components/_variables.scss:91 */
+  --grey-base: #B4B4B7; /* src/scss/components/_color-variables.scss:5 */
+  --grey-lighten-5: #f9fbff; /* src/scss/components/_color-variables.scss:6 */
+  --grey-lighten-4: #f7f7f7; /* src/scss/components/_color-variables.scss:7 */
+  --grey-lighten-3: #eff2fc; /* src/scss/components/_color-variables.scss:8 */
+  --grey-lighten-2: #e1e1e3; /* src/scss/components/_color-variables.scss:9 */
+  --grey-lighten-1: #c6c8d2; /* src/scss/components/_color-variables.scss:10 */
+  --grey-darken-1: #7e808a; /* src/scss/components/_color-variables.scss:11 */
+  --grey-darken-2: #696c75; /* src/scss/components/_color-variables.scss:12 */
+  --grey-darken-3: #4a4c55; /* src/scss/components/_color-variables.scss:13 */
+  --grey-darken-4: #282a32; /* src/scss/components/_color-variables.scss:14 */
+  --blue-base: #0050FF; /* src/scss/components/_color-variables.scss:18 */
+  --blue-lighten-5: #e9ebff; /* src/scss/components/_color-variables.scss:19 */
+  --blue-lighten-4: #c7ccff; /* src/scss/components/_color-variables.scss:20 */
+  --blue-lighten-3: #9facff; /* src/scss/components/_color-variables.scss:21 */
+  --blue-lighten-2: #728aff; /* src/scss/components/_color-variables.scss:22 */
+  --blue-lighten-1: #4a6dff; /* src/scss/components/_color-variables.scss:23 */
+  --blue-darken-1: #0048f3; /* src/scss/components/_color-variables.scss:24 */
+  --blue-darken-2: #003ce6; /* src/scss/components/_color-variables.scss:25 */
+  --blue-darken-3: #002fdb; /* src/scss/components/_color-variables.scss:26 */
+  --blue-darken-4: #0012cb; /* src/scss/components/_color-variables.scss:27 */
+  --blue-darken-5: #3A4867; /* src/scss/components/_color-variables.scss:28 */
+  --red-base: #FF3A52; /* src/scss/components/_color-variables.scss:32 */
+  --red-lighten-5: #FFEBEE; /* src/scss/components/_color-variables.scss:33 */
+  --red-lighten-4: #FFCDD2; /* src/scss/components/_color-variables.scss:34 */
+  --red-lighten-3: #EF9A9A; /* src/scss/components/_color-variables.scss:35 */
+  --red-lighten-2: #E57373; /* src/scss/components/_color-variables.scss:36 */
+  --red-lighten-1: #EF5350; /* src/scss/components/_color-variables.scss:37 */
+  --red-darken-1: #E53935; /* src/scss/components/_color-variables.scss:38 */
+  --red-darken-2: #D32F2F; /* src/scss/components/_color-variables.scss:39 */
+  --red-darken-3: #C62828; /* src/scss/components/_color-variables.scss:40 */
+  --red-darken-4: #B71C1C; /* src/scss/components/_color-variables.scss:41 */
+  --red-accent-1: #FF8A80; /* src/scss/components/_color-variables.scss:42 */
+  --red-accent-2: #FF5252; /* src/scss/components/_color-variables.scss:43 */
+  --red-accent-3: #FF1744; /* src/scss/components/_color-variables.scss:44 */
+  --red-accent-4: #D50000; /* src/scss/components/_color-variables.scss:45 */
+  --shades-white: #FFFFFF; /* src/scss/components/_color-variables.scss:50 */
+  --shades-transparent: transparent; /* src/scss/components/_color-variables.scss:51 */
+  --max-mobile: 992px; /* src/scss/global/_breakpoints.scss:1 */
+  --md-mobile: 768px; /* src/scss/global/_breakpoints.scss:2 */
+  --sm-mobile: 576px; /* src/scss/global/_breakpoints.scss:3 */
+  --min-tablet: 660px; /* src/scss/global/_breakpoints.scss:4 */
+}

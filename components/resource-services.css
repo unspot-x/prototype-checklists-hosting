@@ -1,0 +1,292 @@
+/* src/ng-app/feature/admin/resource-services/resource-services.component.scss 672c0fe 2026-11-23, :host → resource-services */
+resource-services .ung-resource-services__icon {
+  width: 24px;
+  height: 24px;
+  min-width: 24px;
+  min-height: 24px;
+  background-color: #0050FF;
+  transition: background-color 0.3s ease;
+}
+resource-services .ung-resource-services__title {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+resource-services .ung-resource-services__title > h5 {
+  width: 80%;
+  margin: 48px auto 24px 0;
+}
+resource-services .ung-resource-services__add {
+  width: 206px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+}
+resource-services .ung-resource-services__add:hover .ung-resource-services__icon {
+  background-color: #4E85FF;
+}
+resource-services .ung-resource-services__add:active .ung-resource-services__icon {
+  background-color: #0045DD;
+}
+resource-services .ung-resource-services__add:disabled .ung-resource-services__icon {
+  background-color: #9F9F9F;
+}
+resource-services .ung-resource-services_skeleton .ung-resource-services__title {
+  margin: 48px 0 24px;
+}
+resource-services .ung-resource-services__filter {
+  display: flex;
+  gap: 16px;
+  margin-bottom: 16px;
+}
+@media screen and (max-width: 992px) {
+  resource-services .ung-resource-services__filter {
+    flex-direction: column;
+  }
+}
+resource-services .ung-resource-services__filter-item {
+  flex: 1;
+}
+resource-services .ung-resource-services__edit, resource-services .ung-resource-services__delete {
+  font-size: 14px;
+  font-weight: 400;
+  line-height: 20px;
+  transition: color 0.3s ease, opacity 0.3s ease;
+  opacity: 0;
+  pointer-events: none;
+  cursor: pointer;
+}
+@media screen and (max-width: 992px) {
+  resource-services .ung-resource-services__edit, resource-services .ung-resource-services__delete {
+    opacity: 1;
+    pointer-events: initial;
+  }
+}
+resource-services .ung-resource-services__edit {
+  color: #0050FF;
+}
+resource-services .ung-resource-services__edit:hover {
+  color: #4E85FF;
+}
+resource-services .ung-resource-services__edit:active {
+  color: #0045DD;
+}
+resource-services .ung-resource-services__delete {
+  color: #FF3A52;
+}
+resource-services .ung-resource-services__delete:hover {
+  color: #FF6D7F;
+}
+resource-services .ung-resource-services__delete:active {
+  color: #D22A3F;
+}
+resource-services .ung-resource-services .ung-table__head-column,
+resource-services .ung-resource-services .ung-table__column {
+  flex: initial;
+}
+@media screen and (max-width: 992px) {
+  resource-services .ung-resource-services .ung-table__head-column,
+  resource-services .ung-resource-services .ung-table__column {
+    opacity: 1;
+    pointer-events: initial;
+  }
+}
+resource-services .ung-resource-services .ung-table__tbody .ung-resource-services__service-name .ung-resource-services__wrapper-service-name {
+  display: -webkit-box;
+  -webkit-box-orient: vertical;
+  -webkit-line-clamp: 2;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: normal;
+}
+@media screen and (max-width: 992px) {
+  resource-services .ung-resource-services .ung-table__tbody .ung-resource-services__service-name .ung-resource-services__wrapper-service-name {
+    display: block;
+    text-align: right;
+    white-space: nowrap;
+  }
+}
+@media (hover: hover) {
+  resource-services .ung-resource-services .ung-table__tbody:hover {
+    background-color: #F6F8FF;
+  }
+}
+@media screen and (hover: hover) and (max-width: 992px) {
+  resource-services .ung-resource-services .ung-table__tbody:hover {
+    background-color: initial;
+  }
+}
+@media (hover: hover) {
+  resource-services .ung-resource-services .ung-table__tbody:hover .ung-resource-services__edit {
+    opacity: 1;
+    pointer-events: initial;
+  }
+  resource-services .ung-resource-services .ung-table__tbody:hover .ung-resource-services__delete {
+    opacity: 1;
+    pointer-events: initial;
+  }
+}
+resource-services .ung-resource-services .ung-table__tbody-right .ung-resource-services__service-name {
+  text-align: end;
+}
+resource-services .ung-resource-services .ung-table__thead .ung-resource-services__status,
+resource-services .ung-resource-services .ung-table__tbody .ung-resource-services__status {
+  width: 6%;
+}
+resource-services .ung-resource-services .ung-table__thead .ung-resource-services__service-type,
+resource-services .ung-resource-services .ung-table__tbody .ung-resource-services__service-type {
+  width: 17%;
+}
+resource-services .ung-resource-services .ung-table__thead .ung-resource-services__service-name,
+resource-services .ung-resource-services .ung-table__tbody .ung-resource-services__service-name {
+  width: 17%;
+}
+resource-services .ung-resource-services .ung-table__thead .ung-resource-services__request-type,
+resource-services .ung-resource-services .ung-table__tbody .ung-resource-services__request-type {
+  width: 100%;
+  max-width: 164px;
+}
+resource-services .ung-resource-services .ung-table__thead .ung-resource-services__actions,
+resource-services .ung-resource-services .ung-table__tbody .ung-resource-services__actions {
+  width: 100%;
+  max-width: 164px;
+}
+resource-services .ung-resource-services .ung-table__thead .ung-resource-services__actions .ung-table__content,
+resource-services .ung-resource-services .ung-table__tbody .ung-resource-services__actions .ung-table__content {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 24px;
+}
+resource-services .ung-resource-services .ung-table__thead .ung-resource-services__status,
+resource-services .ung-resource-services .ung-table__thead .ung-resource-services__service-type,
+resource-services .ung-resource-services .ung-table__thead .ung-resource-services__service-name,
+resource-services .ung-resource-services .ung-table__thead .ung-resource-services__request-type,
+resource-services .ung-resource-services .ung-table__thead .ung-resource-services__actions,
+resource-services .ung-resource-services .ung-table__tbody .ung-resource-services__status,
+resource-services .ung-resource-services .ung-table__tbody .ung-resource-services__service-type,
+resource-services .ung-resource-services .ung-table__tbody .ung-resource-services__service-name,
+resource-services .ung-resource-services .ung-table__tbody .ung-resource-services__request-type,
+resource-services .ung-resource-services .ung-table__tbody .ung-resource-services__actions {
+  flex: initial;
+}
+@media screen and (max-width: 992px) {
+  resource-services .ung-resource-services .ung-table__thead .ung-resource-services__status,
+  resource-services .ung-resource-services .ung-table__thead .ung-resource-services__service-type,
+  resource-services .ung-resource-services .ung-table__thead .ung-resource-services__service-name,
+  resource-services .ung-resource-services .ung-table__thead .ung-resource-services__request-type,
+  resource-services .ung-resource-services .ung-table__thead .ung-resource-services__actions,
+  resource-services .ung-resource-services .ung-table__tbody .ung-resource-services__status,
+  resource-services .ung-resource-services .ung-table__tbody .ung-resource-services__service-type,
+  resource-services .ung-resource-services .ung-table__tbody .ung-resource-services__service-name,
+  resource-services .ung-resource-services .ung-table__tbody .ung-resource-services__request-type,
+  resource-services .ung-resource-services .ung-table__tbody .ung-resource-services__actions {
+    width: 100%;
+  }
+}
+resource-services .ung-resource-services .ung-table__thead .ung-resource-services__executor,
+resource-services .ung-resource-services .ung-table__tbody .ung-resource-services__executor {
+  flex: 0 0 25%;
+  max-width: 25%;
+  min-width: 0;
+  gap: 8px;
+  overflow: hidden;
+}
+resource-services .ung-resource-services .ung-table__thead .ung-resource-services__executor .ung-table__content,
+resource-services .ung-resource-services .ung-table__tbody .ung-resource-services__executor .ung-table__content {
+  min-width: 0;
+  max-width: 100%;
+  width: 100%;
+  overflow: hidden;
+  padding: 6px 16px;
+}
+@media screen and (max-width: 992px) {
+  resource-services .ung-resource-services .ung-table__thead .ung-resource-services__executor,
+  resource-services .ung-resource-services .ung-table__tbody .ung-resource-services__executor {
+    flex: initial;
+    max-width: none;
+    width: 100%;
+  }
+}
+resource-services .ung-resource-services .ung-table__thead .ung-resource-services__office,
+resource-services .ung-resource-services .ung-table__tbody .ung-resource-services__office {
+  flex: 0 0 20%;
+  max-width: 20%;
+  min-width: 0;
+  gap: 8px;
+  overflow: hidden;
+}
+resource-services .ung-resource-services .ung-table__thead .ung-resource-services__office-wrapper,
+resource-services .ung-resource-services .ung-table__tbody .ung-resource-services__office-wrapper {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px;
+}
+resource-services .ung-resource-services .ung-table__thead .ung-resource-services__office-item,
+resource-services .ung-resource-services .ung-table__tbody .ung-resource-services__office-item {
+  border-radius: 90px;
+  display: flex;
+  padding: 4px 12px;
+  align-items: center;
+  gap: 6px;
+  font-size: 12px;
+  font-weight: 600;
+  line-height: 18px;
+  text-transform: uppercase;
+}
+resource-services .ung-resource-services .ung-table__thead .ung-resource-services__office_disabled .ung-resource-services__office-item,
+resource-services .ung-resource-services .ung-table__tbody .ung-resource-services__office_disabled .ung-resource-services__office-item {
+  background-color: #F0F0F0;
+  color: #9F9F9F;
+}
+resource-services .ung-resource-services .ung-table__thead .ung-resource-services__office_disabled .ung-resource-services__all-offices-text,
+resource-services .ung-resource-services .ung-table__tbody .ung-resource-services__office_disabled .ung-resource-services__all-offices-text {
+  color: #9F9F9F;
+}
+resource-services .ung-resource-services .ung-table__thead .ung-resource-services__office_disabled .ung-resource-services__all-offices-icon,
+resource-services .ung-resource-services .ung-table__tbody .ung-resource-services__office_disabled .ung-resource-services__all-offices-icon {
+  background-color: #F7F7F7;
+}
+resource-services .ung-resource-services .ung-table__thead .ung-resource-services__office_disabled .ung-resource-services__all-offices-icon svg-icon,
+resource-services .ung-resource-services .ung-table__tbody .ung-resource-services__office_disabled .ung-resource-services__all-offices-icon svg-icon {
+  background: #9F9F9F;
+}
+resource-services .ung-resource-services .ung-table__thead .ung-resource-services__all-offices,
+resource-services .ung-resource-services .ung-table__tbody .ung-resource-services__all-offices {
+  display: flex;
+  gap: 2px;
+  align-items: center;
+}
+resource-services .ung-resource-services .ung-table__thead .ung-resource-services__all-offices-text,
+resource-services .ung-resource-services .ung-table__tbody .ung-resource-services__all-offices-text {
+  font-size: 12px;
+  font-weight: 400;
+  line-height: 18px;
+}
+resource-services .ung-resource-services .ung-table__thead .ung-resource-services__all-offices-icon,
+resource-services .ung-resource-services .ung-table__tbody .ung-resource-services__all-offices-icon {
+  border-radius: 100px;
+  width: 24px;
+  height: 24px;
+  background-color: #E9F0FD;
+  padding: 4px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+resource-services .ung-resource-services .ung-table__thead .ung-resource-services__all-offices-icon svg-icon,
+resource-services .ung-resource-services .ung-table__tbody .ung-resource-services__all-offices-icon svg-icon {
+  display: block;
+  width: 16px;
+  height: 16px;
+  background: #B3CBFF;
+}
+resource-services .ung-resource-services__gray-text {
+  color: #9F9F9F;
+}
+resource-services .ung-resource-services__status-skeleton {
+  display: block;
+  cursor: not-allowed;
+}

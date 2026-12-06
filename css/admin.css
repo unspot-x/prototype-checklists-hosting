@@ -1,0 +1,266 @@
+/* Группа «admin»: стили экранов настройки (чек-листы, объекты, обходы).
+ * Таблицы, переключатели, чекбоксы, чипы, поля, предупреждения — из стилей продукта (тот же разметочный каркас).
+ * Здесь только то, чего в стилях продукта нет или что зависит от оболочки компонента.
+ * Цвета — палитра продукта: #0050FF основной, #0045DD нажатие, #E9F0FD фон выбранного, #F6F8FF фон карточки,
+ * #B4B4B7 рамка, #4E85FF наведение, #FF3A52 ошибка, #9F9F9F приглушённый текст, #282A32 текст. */
+
+/* образец: frontend-angularjs ng-app/feature/admin/resource-services (оболочка компонента — display:block) */
+resource-services, add-resource-service-modal { display: block; }
+.adm-page { padding-bottom: 48px; }
+.adm-res, .adm-res .ung-table { text-align: left; }
+resource-services .ung-resource-services__title > h5 { text-align: left; }
+resource-services .adm-tbl ung-table-column { word-break: normal; overflow-wrap: anywhere; display: flex; }
+resource-services .adm-tbl ung-table-column > .ung-table__content { display: flex; align-items: center; justify-content: flex-start; width: 100%; min-width: 0; text-align: left; }
+
+/* ---------- таблицы: ширины колонок (образец: resource-services.component.scss, ung-table) ---------- */
+resource-services .adm-tbl .ung-table__thead .ung-table__head-column,
+resource-services .adm-tbl .ung-table__tbody ung-table-column { flex: initial; box-sizing: border-box; padding-right: 12px; min-width: 0; }
+resource-services .adm-tbl .ung-table__thead .ung-resource-services__status,
+resource-services .adm-tbl .ung-table__tbody ung-table-column.ung-resource-services__status { width: 6%; min-width: 72px; }
+resource-services .adm-tbl .ung-table__thead .adm-act-col,
+resource-services .adm-tbl .ung-table__tbody ung-table-column.adm-act-col { flex: 1 1 auto; min-width: 150px; padding-right: 0; }
+.adm-tbl .ung-table__tbody { position: relative; }
+/* чек-листы */
+resource-services .adm-tbl .adm-cl-name { width: 32%; }
+resource-services .adm-tbl .adm-cl-items { width: 18%; }
+resource-services .adm-tbl .adm-cl-rounds { width: 16%; }
+resource-services .adm-tbl .adm-cl-name + .adm-cl-items + .adm-cl-rounds + .adm-act-col { min-width: 232px; }
+/* объекты */
+resource-services .adm-tbl .adm-ob-sel { width: 40px; min-width: 40px; padding-right: 0; }
+resource-services .adm-tbl .adm-ob-name { width: 20%; }
+resource-services .adm-tbl .adm-ob-kind { width: 11%; }
+resource-services .adm-tbl .adm-ob-link { width: 13%; }
+resource-services .adm-tbl .adm-ob-cap { width: 8%; min-width: 90px; }
+resource-services .adm-tbl .adm-ob-qr { width: 11%; }
+resource-services .adm-tbl .adm-ob-rounds { width: 8%; min-width: 80px; }
+resource-services .adm-tbl .ung-table__thead .adm-ob-status,
+resource-services .adm-tbl .ung-table__tbody ung-table-column.adm-ob-status { width: 6%; }
+resource-services .adm-tbl .adm-ob-act { min-width: 190px; }
+resource-services .adm-tbl .adm-ind2.adm-ob-name .ung-table__content, .adm-ind2 .ung-table__content { padding-left: 24px; }
+/* обходы */
+resource-services .adm-tbl .adm-r-name { width: 19%; }
+resource-services .adm-tbl .adm-r-where { width: 12%; }
+resource-services .adm-tbl .adm-r-exec { width: 16%; }
+resource-services .adm-tbl .adm-r-sched { width: 17%; }
+resource-services .adm-tbl .adm-r-nc { width: 14%; }
+resource-services .adm-tbl .adm-r-act { min-width: 150px; }
+
+.ung-table__content { min-width: 0; }
+.adm-stack { display: flex; flex-direction: column; min-width: 0; max-width: 100%; gap: 2px; }
+.adm-ell { display: block; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; min-width: 0; }
+.adm-sub { display: block; font-size: 12px; line-height: 16px; color: #9F9F9F; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.adm-grow { flex: 1 1 auto; min-width: 0; }
+.adm-ph { color: #9F9F9F; }
+.adm-b { font-weight: 600; }
+.adm-wrap { display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 3; overflow: hidden; }
+.adm-name-link { color: #0050FF; cursor: pointer; font-weight: 600; }
+.adm-name-link:hover { color: #0045DD; text-decoration: underline; }
+.adm-name-link.ung-resource-services__gray-text { color: #9F9F9F; }
+.adm-link { border: 0; background: none; padding: 0; margin: 0; font: inherit; color: #0050FF; cursor: pointer; text-align: left; }
+.adm-link:hover { color: #0045DD; text-decoration: underline; }
+.adm-warn-t { color: #FF9F0A; }
+.adm-off-tag { margin-left: 8px; padding: 0 6px; border-radius: 4px; background: #F0F0F0; color: #696C75; font-size: 12px; line-height: 18px; font-weight: 400; }
+.adm-ava { display: inline-flex; align-items: center; justify-content: center; width: 32px; height: 32px; border-radius: 50%; background: #5C96BD; color: #fff; font-size: 12px; font-weight: 600; }
+.adm-sw { display: inline-flex; align-items: center; margin: 0; }
+.adm-qr-btn { border: 0; background: none; padding: 0; font: inherit; color: inherit; text-align: left; cursor: pointer; max-width: 100%; }
+.adm-qr-btn:hover .adm-ell { color: #0050FF; }
+
+/* ссылки действий — как в resource-services: видны при наведении на строку */
+.adm-act-col .ung-table__content { display: flex; align-items: center; gap: 16px; flex-wrap: wrap; }
+.adm-act { border: 0; background: none; padding: 0; font: inherit; cursor: pointer; white-space: nowrap; }
+.ung-table__tbody:focus-within .adm-act { opacity: 1; pointer-events: initial; }
+
+/* ---------- верх страницы ---------- */
+.adm-title-btns { display: flex; gap: 12px; flex-wrap: wrap; }
+.adm-add { width: auto; white-space: nowrap; }
+.adm-add[disabled] { opacity: .5; cursor: not-allowed; }
+.adm-empty { padding: 48px 0; }
+.adm-empty__btns { display: flex; gap: 12px; justify-content: center; margin-top: 16px; }
+.adm-summary { margin: 0 0 16px; color: #696C75; font-size: 14px; line-height: 20px; }
+.adm-toolbar { display: flex; gap: 12px; align-items: center; margin-bottom: 16px; }
+.adm-search { position: relative; flex: 1 1 auto; max-width: 480px; }
+.adm-search .un-input { padding-left: 44px; margin: 0; width: 100%; box-sizing: border-box; }
+.adm-search__i { position: absolute; left: 12px; top: 50%; transform: translateY(-50%); display: inline-flex; pointer-events: none; }
+.adm-filter-btn { display: inline-flex; align-items: center; gap: 8px; white-space: nowrap; }
+.adm-applied { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 16px; }
+.adm-chip-x { display: inline-flex; align-items: center; gap: 8px; padding: 4px 8px 4px 12px; border-radius: 16px; background: #E9F0FD; color: #0050FF; font-size: 14px; line-height: 20px; }
+.adm-chip-x button { display: inline-flex; border: 0; background: none; padding: 2px; cursor: pointer; }
+
+.adm-filter { display: flex; gap: 16px; flex-wrap: wrap; align-items: flex-end; margin-bottom: 8px; }
+.adm-filter .ung-resource-services__filter-item { flex: 1 1 200px; min-width: 180px; max-width: 280px; margin: 0; }
+.adm-filter2 { display: flex; align-items: center; gap: 24px; flex-wrap: wrap; margin-bottom: 16px; }
+.adm-bulk { display: flex; align-items: center; gap: 16px; padding: 8px 16px; margin-bottom: 8px; border-radius: 8px; background: #E9F0FD; font-size: 14px; }
+.adm-grp { align-self: stretch; width: 100%; box-sizing: border-box; display: flex; align-items: center; gap: 8px; padding: 10px 12px; cursor: pointer; background: #F6F8FF; border-bottom: 1px solid #F0F0F0; font-weight: 600; }
+.adm-grp-f { padding-left: 36px; background: #FBFBFB; font-weight: 500; }
+.adm-grp-n { color: #9F9F9F; font-weight: 400; font-size: 12px; }
+.adm-chev { display: inline-flex; flex: none; transition: transform .15s; }
+.adm-chev.up { transform: rotate(180deg); }
+.adm-grp .adm-chev { transform: rotate(-90deg); }
+.adm-grp .adm-chev.up { transform: rotate(0); }
+
+/* ---------- выпадающий список (образец: ng-select продукта: рамка #B4B4B7, наведение #4E85FF, фокус #0045DD) ---------- */
+.adm-dd { position: relative; width: 100%; }
+.adm-sel { display: flex; align-items: center; gap: 8px; width: 100%; min-height: 48px; padding: 6px 12px; box-sizing: border-box; border: 1px solid #B4B4B7; border-radius: 8px; background: #fff; color: #282A32; font: inherit; text-align: left; cursor: pointer; }
+.adm-sel:hover { border-color: #4E85FF; }
+.adm-sel:focus-visible, .adm-sel.open { border-color: #0045DD; outline: 0; }
+.adm-sel.err { border-color: #FF3A52; }
+.adm-sel[disabled] { background: #F6F6F6; cursor: not-allowed; border-color: #E0E0E0; color: #9F9F9F; }
+.adm-sel__v { flex: 1 1 auto; min-width: 0; display: flex; align-items: center; gap: 8px; overflow: hidden; }
+.adm-sel__v > .adm-stack { flex: 1 1 auto; }
+.adm-sel > svg, .adm-sel > .un-icon { flex: none; }
+.adm-sel.open > .un-icon:last-child { transform: rotate(180deg); }
+.adm-clear { display: inline-flex; padding: 2px; border-radius: 4px; }
+.adm-clear:hover { background: #E9F0FD; }
+.adm-more { flex: none; padding: 0 6px; border-radius: 4px; background: #E9F0FD; color: #0050FF; font-size: 12px; line-height: 20px; }
+.adm-dd-list { position: absolute; z-index: 20; left: 0; right: 0; top: calc(100% + 4px); background: #fff; border: 1px solid #B4B4B7; border-radius: 8px; box-shadow: 0 8px 24px rgba(40, 42, 50, .16); overflow: hidden; }
+.adm-dd--w200 { max-width: 200px; }
+.adm-dd--chip { width: auto; display: inline-block; }
+.adm-dd--chip .adm-sel { min-height: 32px; padding: 0 12px; border-radius: 16px; border-style: dashed; border-color: #0050FF; color: #0050FF; gap: 4px; }
+.adm-dd--chip .adm-sel__v { gap: 4px; }
+.adm-dd--chip .adm-dd-list { right: auto; min-width: 120px; }
+.adm-dd-opts { max-height: 240px; overflow-y: auto; padding: 4px 0; }
+.adm-dd-head { padding: 8px; border-bottom: 1px solid #F0F0F0; }
+.adm-dd-head .un-input { margin: 0; width: 100%; box-sizing: border-box; }
+.adm-opt { display: flex; align-items: center; gap: 10px; padding: 8px 12px; cursor: pointer; min-height: 20px; }
+.adm-opt:hover { background: #F6F8FF; }
+.adm-opt.on { background: #E9F0FD; }
+.adm-opt.off { color: #9F9F9F; cursor: not-allowed; }
+.adm-opt.off:hover { background: transparent; }
+.adm-opt__t { flex: 1 1 auto; min-width: 0; }
+.adm-opt-all { border-bottom: 1px solid #F0F0F0; }
+.adm-opt-all .adm-count { color: #9F9F9F; font-size: 12px; }
+.adm-opt-empty { padding: 12px; color: #9F9F9F; }
+.adm-cb { flex: none; display: inline-flex; align-items: center; justify-content: center; width: 18px; height: 18px; box-sizing: border-box; border: 2px solid #B4B4B7; border-radius: 4px; background: #fff; }
+.adm-cb.on { background: #0050FF; border-color: #0050FF; }
+.adm-rb { flex: none; width: 18px; height: 18px; box-sizing: border-box; border: 2px solid #B4B4B7; border-radius: 50%; background: #fff; }
+.adm-rb.on { border: 5px solid #0050FF; }
+.adm-chip-t { white-space: nowrap; }
+
+/* выбор офиса (образец: ung-tree-select) */
+.adm-tree .ung-tree-select__search { margin-bottom: 8px; }
+.adm-tree .ung-tree-select__search .un-input { margin: 0; width: 100%; box-sizing: border-box; }
+.ung-tree-select__collapse { display: flex; gap: 16px; margin-bottom: 8px; }
+.adm-tree-list { max-height: 320px; overflow-y: auto; }
+.adm-tree-row { display: flex; align-items: center; gap: 8px; min-height: 40px; padding-right: 8px; cursor: pointer; border-radius: 6px; }
+.adm-tree-row:hover { background: #F6F8FF; }
+.adm-tree-row.on { background: #E9F0FD; }
+.adm-tree-arr { display: inline-flex; width: 24px; justify-content: center; flex: none; }
+.adm-tree-arr.closed { transform: rotate(-90deg); }
+.ung-tree-select__empty { padding: 16px; color: #9F9F9F; text-align: center; }
+
+/* ---------- формы в окнах (образец: add-resource-service-modal / resource-service-form) ---------- */
+.adm-form { display: flex; flex-direction: column; gap: 16px; padding-bottom: 8px; }
+.adm-sec { display: flex; flex-direction: column; gap: 12px; padding: 16px; border-radius: 12px; background: #F6F8FF; }
+.adm-sec__head { display: flex; align-items: center; justify-content: space-between; gap: 12px; }
+.adm-sec-i { font-size: 14px; line-height: 20px; color: #696C75; }
+.adm-count { color: #696C75; font-size: 14px; }
+.adm-alert-t { font-size: 14px; line-height: 20px; }
+.adm-field { margin: 0; position: relative; }
+.adm-field .un-input, .adm-field .un-textarea { width: 100%; box-sizing: border-box; margin: 0; }
+.adm-field-err .un-input, .adm-invalid, .adm-field-err .un-textarea { border-color: #FF3A52 !important; }
+.adm-err { margin-top: 4px; font-size: 12px; line-height: 16px; color: #FF3A52; }
+.adm-hint { display: block; margin-top: 4px; font-size: 12px; line-height: 16px; color: #9F9F9F; }
+.adm-hint--up { margin-top: -8px; }
+.adm-hint--flags { margin-top: -4px; }
+.adm-lbl-b { display: block; margin-bottom: 4px; font-size: 14px; line-height: 20px; color: #696C75; }
+.adm-chips { display: flex; flex-wrap: wrap; gap: 8px; }
+.adm-fgroup { display: flex; flex-direction: column; gap: 4px; }
+.adm-fgroup > .adm-lbl-b { margin-bottom: 0; }
+.adm-grid2 { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
+.adm-grid3 { display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 16px; }
+.adm-flags { display: flex; flex-wrap: wrap; gap: 8px 24px; }
+.adm-counter { display: block; margin-top: 4px; text-align: right; font-size: 12px; color: #9F9F9F; }
+.adm-inline { display: flex; align-items: center; gap: 8px; }
+.adm-w120 { width: 120px !important; }
+.adm-w200 { width: 200px !important; }
+.adm-form .ung-week-day-selector { display: flex; gap: 8px; flex-wrap: wrap; }
+.adm-conf-list { margin: 8px 0 0; padding-left: 20px; font-size: 14px; line-height: 20px; }
+.adm-conf-list--err { color: #282A32; }
+.adm-confirm-text { font-size: 14px; line-height: 20px; padding: 0 0 8px; }
+
+/* пункты чек-листа */
+.adm-items { display: flex; flex-direction: column; gap: 8px; }
+.adm-item { border: 1px solid #E0E0E0; border-radius: 8px; background: #fff; }
+.adm-item.open { border-color: #B4B4B7; }
+.adm-item.err { border-color: #FF3A52; }
+.adm-item__h { display: flex; align-items: center; gap: 12px; min-height: 56px; padding: 8px 12px; cursor: pointer; }
+.adm-item__t { font-weight: 600; }
+.adm-num { flex: none; display: inline-flex; align-items: center; justify-content: center; width: 24px; height: 24px; border-radius: 50%; background: #E9F0FD; color: #0050FF; font-size: 12px; font-weight: 600; }
+.adm-tag { flex: none; padding: 0 8px; border-radius: 4px; background: #F0F0F0; color: #696C75; font-size: 12px; line-height: 20px; }
+.adm-tools { display: flex; flex: none; gap: 2px; }
+.adm-ibtn { display: inline-flex; border: 0; background: none; padding: 4px; border-radius: 4px; cursor: pointer; }
+.adm-ibtn:hover:not([disabled]) { background: #E9F0FD; }
+.adm-ibtn[disabled] { opacity: .35; cursor: not-allowed; }
+.adm-item__b { display: flex; flex-direction: column; gap: 16px; padding: 0 12px 16px; border-top: 1px solid #F0F0F0; padding-top: 16px; }
+.adm-add-row { display: flex; align-items: center; gap: 12px; }
+.adm-btn-add { display: inline-flex; align-items: center; gap: 8px; }
+
+/* расписание обхода */
+.adm-times { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; }
+.adm-time { display: inline-flex; align-items: center; gap: 6px; padding: 4px 8px 4px 12px; border-radius: 16px; background: #E9F0FD; color: #0050FF; }
+.adm-time button { display: inline-flex; border: 0; background: none; padding: 2px; cursor: pointer; }
+.adm-pv { display: flex; flex-direction: column; gap: 4px; padding: 8px; border-radius: 8px; background: #fff; max-height: 168px; overflow-y: auto; }
+.adm-pv__row { display: flex; align-items: center; gap: 8px; font-size: 14px; }
+.adm-preview { display: flex; flex-direction: column; gap: 8px; padding: 16px; border-radius: 12px; border: 1px dashed #B4B4B7; background: #fff; }
+.adm-preview__list { display: flex; flex-direction: column; gap: 4px; font-size: 14px; }
+.adm-preview__n { font-weight: 600; font-size: 14px; }
+
+/* QR-метка */
+.adm-qr { display: flex; flex-direction: column; gap: 8px; font-size: 14px; line-height: 20px; }
+.adm-qr__row { display: flex; gap: 12px; font-size: 14px; line-height: 20px; }
+.adm-qr__k { flex: none; width: 96px; color: #9F9F9F; }
+.adm-qr__btns { display: flex; flex-wrap: wrap; align-items: center; gap: 12px; margin-top: 4px; }
+
+/* малое окно (310px): кнопки друг под другом, по ширине */
+.proto-overlay .proto-pane.un-ng-modal-panel__minimal .un-ng-modal-actions { flex-direction: column; padding: 0 16px 16px !important; border-top: 0; gap: 8px; }
+.proto-overlay .proto-pane.un-ng-modal-panel__minimal .un-ng-modal-actions .un-btn { width: 100%; }
+
+/* Телефон: админка показывается видом компьютера с прокруткой внутри блока (RS-12) —
+ * возвращаем таблице вид компьютера поверх мобильных правил ung-table и resource-services. */
+@media (max-width: 992px) {
+  .proto-desktop-frame .adm-tbl { align-items: flex-start; }
+  .proto-desktop-frame .adm-tbl .ung-table__thead, .proto-desktop-frame .adm-tbl .ung-table__tbody { flex-direction: row; gap: 12px; }
+  .proto-desktop-frame .adm-tbl .ung-table__head-column { flex: initial; height: auto; padding: 26px 0 0; overflow: visible; justify-content: flex-start; align-items: center; gap: 12px; }
+  .proto-desktop-frame .adm-tbl ung-table-column { flex-direction: row; align-items: center; padding: 16px 0 0; margin-bottom: 16px; border-top: 1px solid #CBCBCD; border-bottom: 0; width: auto; gap: 12px; overflow: visible; }
+  .proto-desktop-frame resource-services .adm-filter { flex-direction: row; }
+  .proto-desktop-frame .adm-act-col .ung-table__content { flex-wrap: wrap; }
+  .proto-desktop-frame resource-services .adm-tbl .ung-table__thead .ung-table__head-column { flex: initial; box-sizing: border-box; padding-right: 12px; min-width: 0; }
+  .proto-desktop-frame resource-services .adm-tbl .ung-table__thead .ung-resource-services__status { width: 6%; min-width: 72px; }
+  .proto-desktop-frame resource-services .adm-tbl .ung-table__thead .adm-act-col { flex: 1 1 auto; min-width: 150px; padding-right: 0; width: auto; }
+  .proto-desktop-frame resource-services .adm-tbl .ung-table__thead .adm-ob-status { width: 6%; }
+  .proto-desktop-frame resource-services .adm-tbl .adm-ob-act { min-width: 190px; }
+  .proto-desktop-frame resource-services .adm-tbl .adm-ob-sel { width: 40px; min-width: 40px; padding-right: 0; }
+  .proto-desktop-frame resource-services .adm-tbl ung-table-column > .ung-table__content { display: flex; align-items: center; justify-content: flex-start; width: 100%; min-width: 0; text-align: left; }
+  .proto-desktop-frame resource-services .adm-tbl .ung-table__tbody ung-table-column { flex: initial; box-sizing: border-box; padding-right: 12px; min-width: 0; }
+  .proto-desktop-frame resource-services .adm-tbl .ung-table__tbody ung-table-column.ung-resource-services__status { width: 6%; min-width: 72px; }
+  .proto-desktop-frame resource-services .adm-tbl .ung-table__tbody ung-table-column.adm-act-col { flex: 1 1 auto; min-width: 150px; padding-right: 0; }
+  .proto-desktop-frame resource-services .adm-tbl .adm-cl-name { width: 32%; }
+  .proto-desktop-frame resource-services .adm-tbl .adm-cl-items { width: 18%; }
+  .proto-desktop-frame resource-services .adm-tbl .adm-cl-rounds { width: 16%; }
+  .proto-desktop-frame resource-services .adm-tbl .adm-cl-name + .adm-cl-items + .adm-cl-rounds + .adm-act-col { min-width: 232px; }
+  .proto-desktop-frame resource-services .adm-tbl .adm-ob-sel { width: 40px; min-width: 40px; padding-right: 0; }
+  .proto-desktop-frame resource-services .adm-tbl .adm-ob-name { width: 20%; }
+  .proto-desktop-frame resource-services .adm-tbl .adm-ob-kind { width: 11%; }
+  .proto-desktop-frame resource-services .adm-tbl .adm-ob-link { width: 13%; }
+  .proto-desktop-frame resource-services .adm-tbl .adm-ob-cap { width: 8%; min-width: 90px; }
+  .proto-desktop-frame resource-services .adm-tbl .adm-ob-qr { width: 11%; }
+  .proto-desktop-frame resource-services .adm-tbl .adm-ob-rounds { width: 8%; min-width: 80px; }
+  .proto-desktop-frame resource-services .adm-tbl .ung-table__tbody ung-table-column.adm-ob-status { width: 6%; }
+  .proto-desktop-frame resource-services .adm-tbl .adm-ob-act { min-width: 190px; }
+  .proto-desktop-frame resource-services .adm-tbl .adm-r-name { width: 19%; }
+  .proto-desktop-frame resource-services .adm-tbl .adm-r-where { width: 12%; }
+  .proto-desktop-frame resource-services .adm-tbl .adm-r-exec { width: 16%; }
+  .proto-desktop-frame resource-services .adm-tbl .adm-r-sched { width: 17%; }
+  .proto-desktop-frame resource-services .adm-tbl .adm-r-nc { width: 14%; }
+  .proto-desktop-frame resource-services .adm-tbl .adm-r-act { min-width: 150px; }
+}
+
+@media (max-width: 992px) {
+  .adm-grid2, .adm-grid3 { grid-template-columns: 1fr; }
+  .adm-item__h { flex-wrap: wrap; }
+  .adm-tools { margin-left: auto; }
+  .adm-toolbar { flex-wrap: wrap; }
+}
+
+/* подписи чекбоксов в формах и фильтрах — основным цветом текста (в стилях продукта они приглушены) */
+.adm-form .ung-checkbox .ung-label-text, .adm-filter2 .ung-checkbox .ung-label-text, .adm-bulk .ung-checkbox .ung-label-text { color: #282A32; }

@@ -1,0 +1,190 @@
+/* src/ng-app/shared/components/ung-table/ung-table.component.scss 672c0fe 2026-11-23, :host → ung-table */
+.ung-table {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: flex-start;
+}
+@media screen and (max-width: 992px) {
+  .ung-table {
+    flex-direction: column;
+    flex-wrap: nowrap;
+    align-items: stretch;
+  }
+}
+.ung-table__thead, .ung-table__tbody {
+  width: 100%;
+  display: flex;
+  gap: 12px;
+  transition: background-color 0.3s ease;
+}
+@media screen and (max-width: 992px) {
+  .ung-table__thead, .ung-table__tbody {
+    gap: initial;
+  }
+}
+.ung-table__thead {
+  align-items: flex-start;
+  justify-content: flex-start;
+}
+.ung-table__head-column {
+  flex: 1;
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+  gap: 12px;
+  font-size: 14px;
+  font-weight: 600;
+  line-height: 20px;
+  padding: 26px 0 0;
+  margin-bottom: 26px;
+  border-top: 4px solid #0050FF;
+}
+.ung-table ung-table-column {
+  flex: 1;
+  align-items: center;
+  font-size: 14px;
+  font-weight: 400;
+  line-height: 20px;
+  padding: 16px 0 0;
+  margin-bottom: 16px;
+  border-top: 1px solid #CBCBCD;
+  word-break: break-all;
+}
+@media (max-width: 992px) {
+  .ung-table ung-table-column {
+    padding: 12px 0;
+    flex: 0 0 auto;
+    flex-direction: column;
+    width: 100%;
+    height: auto;
+    min-height: 0;
+    border-top: none;
+    border-bottom: 1px solid #CBCBCD;
+    gap: 6px;
+    margin-bottom: 0;
+    overflow: visible;
+    align-items: stretch;
+    justify-content: flex-start;
+    word-break: normal;
+    overflow-wrap: anywhere;
+  }
+  .ung-table ung-table-column:last-child {
+    border-bottom: none;
+  }
+}
+.ung-table__head-column,
+.ung-table ung-table-column {
+  display: flex;
+  justify-content: flex-start;
+}
+@media screen and (max-width: 992px) {
+  .ung-table__head-column {
+    flex: 1 1 auto;
+    height: 100%;
+    padding: 16px 16px 0;
+    overflow: hidden;
+    justify-content: space-between;
+    align-items: stretch;
+    gap: 16px;
+  }
+}
+.ung-table__tbody {
+  align-items: stretch;
+  justify-content: flex-start;
+}
+@media screen and (max-width: 992px) {
+  .ung-table__tbody {
+    flex-direction: column;
+  }
+}
+@media (hover: hover) {
+  .ung-table__tbody:hover {
+    background-color: #F6F8FF;
+  }
+}
+@media screen and (max-width: 992px) {
+  .ung-table__mobile-title, .ung-table__mobile-body {
+    flex: 0 0 auto;
+    display: flex;
+    align-items: flex-start;
+    flex-wrap: wrap;
+  }
+}
+@media screen and (max-width: 992px) {
+  .ung-table__mobile-body {
+    width: 100%;
+    min-width: 0;
+  }
+}
+@media screen and (max-width: 992px) {
+  .ung-table__mobile-title {
+    justify-content: flex-start;
+    color: #9F9F9F;
+  }
+}
+.ung-table__footer {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 16px;
+  margin-bottom: 8px;
+}
+.ung-table__load-more {
+  width: 100%;
+  max-width: 100%;
+  min-width: 0;
+  overflow-x: auto;
+  -webkit-overflow-scrolling: touch;
+  overscroll-behavior-x: contain;
+}
+.ung-table__load-more > ung-table {
+  display: block;
+  min-width: min-content;
+}
+.ung-table__loader {
+  width: 100%;
+  height: 100px;
+  position: relative;
+}
+.ung-table__not-found {
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+  width: 100%;
+  height: 62px;
+  font-size: 14px;
+}
+.ung-table__empty-search-filters {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 16px;
+  width: 100%;
+  padding: 64px 16px 48px;
+}
+.ung-table__empty-search-filters .ung-table__empty-search-filters-icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 233px;
+  height: 168px;
+}
+.ung-table__empty-search-filters .ung-table__empty-search-filters-icon svg {
+  width: 100%;
+  height: 100%;
+}
+.ung-table__empty-search-filters .ung-table__empty-search-filters-title {
+  font-size: 16px;
+  font-weight: 600;
+  line-height: 22px;
+  text-align: center;
+  color: #282A32;
+}
+.ung-table__no-data-line {
+  border: none;
+  border-top: 1px solid #CBCBCD;
+  width: 100%;
+}

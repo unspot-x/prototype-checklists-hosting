@@ -1,0 +1,52 @@
+/* src/ng-app/shared/components/ung-inline-alert/ung-inline-alert.component.scss 672c0fe 2026-11-23, :host → ung-inline-alert */
+ung-inline-alert {
+  width: 100%;
+}
+ung-inline-alert .alert-wrapper {
+  position: relative;
+  padding: 16px;
+  border-radius: 8px;
+  font-size: 14px;
+  font-weight: 400;
+  background-color: #F6F8FF;
+  overflow: hidden;
+}
+ung-inline-alert .alert-wrapper::before {
+  position: absolute;
+  content: "";
+  top: 0;
+  right: calc(100% - 4px);
+  bottom: 0;
+  left: 0;
+  background: #0050FF;
+}
+ung-inline-alert .alert-wrapper.success {
+  background-color: #EEF7F0;
+}
+ung-inline-alert .alert-wrapper.success::before {
+  background: #55AA68;
+}
+ung-inline-alert .alert-wrapper.warning {
+  background-color: #FFF5ED;
+}
+ung-inline-alert .alert-wrapper.warning::before {
+  background: #FFA048;
+}
+ung-inline-alert .alert-wrapper.error {
+  background-color: #FFEBEE;
+}
+ung-inline-alert .alert-wrapper.error::before {
+  background: #FF3A52;
+}
+ung-inline-alert .alert-wrapper.primary {
+  background-color: #E9F0FD;
+}
+ung-inline-alert .alert-wrapper.primary::before {
+  background: #0050FF;
+}
+ung-inline-alert .alert-wrapper.secondary {
+  background-color: #F7F7F7;
+}
+ung-inline-alert .alert-wrapper.secondary::before {
+  background: #B4B4B7;
+}
