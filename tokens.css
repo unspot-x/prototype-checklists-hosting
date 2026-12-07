@@ -153,3 +153,22 @@
   --sm-mobile: 576px; /* src/scss/global/_breakpoints.scss:3 */
   --min-tablet: 660px; /* src/scss/global/_breakpoints.scss:4 */
 }
+
+
+/* Rounds use the same semantic colors on the schedule, plan and task. */
+:root {
+  --round-text-muted: #696C75;
+  --round-status-planned: #9FB8F5;
+  --round-status-open: var(--primary-color);
+  --round-status-late: var(--warning-yellow-color);
+  --round-status-progress: var(--warning-yellow-color);
+  --round-status-overdue: var(--warning-color);
+  --round-status-done: var(--success-color);
+  --round-status-missed: var(--warning-hover-color);
+  --round-status-inactive: var(--secondary-text-color);
+  --round-status-cancelled: var(--secondary-border-color);
+  --round-radius-small: 4px;
+  --round-radius-medium: 8px;
+  --round-radius-large: 12px;
+  --round-radius-pill: 22px;
+}
