@@ -1,6 +1,6 @@
 /* Стили прототипа. Две части:
  * 1) «новое по образцу» — элементы функции, которых нет в продукте; значения взяты из кода (указан источник) или из tokens.css;
- * 2) служебное — не часть продукта (рамка телефона, плашки-подсказки, позиционирование окна без @angular/cdk). */
+ * 2) служебное — не часть продукта (позиционирование окна без @angular/cdk). */
 
 /* ---------- 1. Новое по образцу ---------- */
 body { font-family: 'Graphik LCG', Helvetica, Arial, sans-serif; color: #282A32; background: #fff; }
@@ -24,9 +24,15 @@ body { font-family: 'Graphik LCG', Helvetica, Arial, sans-serif; color: #282A32;
   .proto-mobile-only { display: block !important; }
   ung-mobile-bar.proto-mobile-only { display: block !important; position: fixed; left: 0; right: 0; bottom: 0; z-index: 999; }
 }
-.proto-note { margin: 12px 16px; padding: 10px 12px; border: 1px dashed #9F9F9F; border-radius: 8px; background: #FBFBFB; color: #696C75; font-size: 12px; line-height: 16px; }
-.proto-hscroll { overflow-x: auto; }
-@media (max-width: 992px) { .proto-hscroll > .proto-desktop-frame { min-width: 1240px; } .proto-hscroll .proto-desktop-only { display: block !important; } }
+@media (max-width: 992px) { body:has([data-screen^="adm-"]) .proto-overlay { display: none; } }
+.admin-scroll { overflow-x: auto; }
+.admin-desktop { min-width: 1240px; }
+.admin-unavailable { padding: 48px 16px; }
+.admin-unavailable h1 { font-size: 24px; line-height: 34px; margin: 0 0 24px; }
+.profile-trigger { border: 0; background: transparent; padding: 0; color: inherit; font: inherit; cursor: pointer; }
+.profile-option { display: flex; flex-direction: column; padding: 12px 0; color: #282A32; }
+.profile-option span { color: #696C75; font-size: 14px; }
+.profile-option[aria-current="true"] strong { color: #0050FF; }
 /* окно без @angular/cdk: позиционирование оверлея (в продукте — cdk-overlay) */
 .proto-overlay { position: fixed; inset: 0; z-index: 1000; }
 .proto-backdrop { position: absolute; inset: 0; background: rgba(40, 42, 50, .32); }
@@ -59,8 +65,3 @@ body { font-family: 'Graphik LCG', Helvetica, Arial, sans-serif; color: #282A32;
 .proto-toast-icon { flex: none; width: 32px; height: 32px; background: center/contain no-repeat; }
 @media (max-width: 992px) { .proto-toasts { bottom: 96px; } }
 .proto-toast { display: flex; align-items: center; gap: 14px; width: 363px; max-width: calc(100vw - 32px); padding: 24px; border-radius: 16px; background: #282A32; color: #fff; font-size: 14px; line-height: 20px; }
-/* рамка телефона (служебная панель → «Вид: телефон») */
-.proto-phone { position: fixed; inset: 0; z-index: 1500; background: rgba(40, 42, 50, .55); display: flex; align-items: center; justify-content: center; }
-.proto-phone iframe { width: 390px; height: min(844px, calc(100vh - 40px)); border: 10px solid #1D1E21; border-radius: 36px; background: #fff; }
-.proto-phone .proto-phone-close { position: absolute; top: 16px; right: 16px; height: 32px; padding: 0 12px; border: 0; border-radius: 4px; background: #fff; font: 12px 'Graphik LCG', sans-serif; cursor: pointer; }
-html.proto-in-frame .proto-panel { display: none !important; }

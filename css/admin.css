@@ -215,52 +215,5 @@ resource-services .adm-tbl .adm-r-act { min-width: 150px; }
 .proto-overlay .proto-pane.un-ng-modal-panel__minimal .un-ng-modal-actions { flex-direction: column; padding: 0 16px 16px !important; border-top: 0; gap: 8px; }
 .proto-overlay .proto-pane.un-ng-modal-panel__minimal .un-ng-modal-actions .un-btn { width: 100%; }
 
-/* Телефон: админка показывается видом компьютера с прокруткой внутри блока (RS-12) —
- * возвращаем таблице вид компьютера поверх мобильных правил ung-table и resource-services. */
-@media (max-width: 992px) {
-  .proto-desktop-frame .adm-tbl { align-items: flex-start; }
-  .proto-desktop-frame .adm-tbl .ung-table__thead, .proto-desktop-frame .adm-tbl .ung-table__tbody { flex-direction: row; gap: 12px; }
-  .proto-desktop-frame .adm-tbl .ung-table__head-column { flex: initial; height: auto; padding: 26px 0 0; overflow: visible; justify-content: flex-start; align-items: center; gap: 12px; }
-  .proto-desktop-frame .adm-tbl ung-table-column { flex-direction: row; align-items: center; padding: 16px 0 0; margin-bottom: 16px; border-top: 1px solid #CBCBCD; border-bottom: 0; width: auto; gap: 12px; overflow: visible; }
-  .proto-desktop-frame resource-services .adm-filter { flex-direction: row; }
-  .proto-desktop-frame .adm-act-col .ung-table__content { flex-wrap: wrap; }
-  .proto-desktop-frame resource-services .adm-tbl .ung-table__thead .ung-table__head-column { flex: initial; box-sizing: border-box; padding-right: 12px; min-width: 0; }
-  .proto-desktop-frame resource-services .adm-tbl .ung-table__thead .ung-resource-services__status { width: 6%; min-width: 72px; }
-  .proto-desktop-frame resource-services .adm-tbl .ung-table__thead .adm-act-col { flex: 1 1 auto; min-width: 150px; padding-right: 0; width: auto; }
-  .proto-desktop-frame resource-services .adm-tbl .ung-table__thead .adm-ob-status { width: 6%; }
-  .proto-desktop-frame resource-services .adm-tbl .adm-ob-act { min-width: 190px; }
-  .proto-desktop-frame resource-services .adm-tbl .adm-ob-sel { width: 40px; min-width: 40px; padding-right: 0; }
-  .proto-desktop-frame resource-services .adm-tbl ung-table-column > .ung-table__content { display: flex; align-items: center; justify-content: flex-start; width: 100%; min-width: 0; text-align: left; }
-  .proto-desktop-frame resource-services .adm-tbl .ung-table__tbody ung-table-column { flex: initial; box-sizing: border-box; padding-right: 12px; min-width: 0; }
-  .proto-desktop-frame resource-services .adm-tbl .ung-table__tbody ung-table-column.ung-resource-services__status { width: 6%; min-width: 72px; }
-  .proto-desktop-frame resource-services .adm-tbl .ung-table__tbody ung-table-column.adm-act-col { flex: 1 1 auto; min-width: 150px; padding-right: 0; }
-  .proto-desktop-frame resource-services .adm-tbl .adm-cl-name { width: 32%; }
-  .proto-desktop-frame resource-services .adm-tbl .adm-cl-items { width: 18%; }
-  .proto-desktop-frame resource-services .adm-tbl .adm-cl-rounds { width: 16%; }
-  .proto-desktop-frame resource-services .adm-tbl .adm-cl-name + .adm-cl-items + .adm-cl-rounds + .adm-act-col { min-width: 232px; }
-  .proto-desktop-frame resource-services .adm-tbl .adm-ob-sel { width: 40px; min-width: 40px; padding-right: 0; }
-  .proto-desktop-frame resource-services .adm-tbl .adm-ob-name { width: 20%; }
-  .proto-desktop-frame resource-services .adm-tbl .adm-ob-kind { width: 11%; }
-  .proto-desktop-frame resource-services .adm-tbl .adm-ob-link { width: 13%; }
-  .proto-desktop-frame resource-services .adm-tbl .adm-ob-cap { width: 8%; min-width: 90px; }
-  .proto-desktop-frame resource-services .adm-tbl .adm-ob-qr { width: 11%; }
-  .proto-desktop-frame resource-services .adm-tbl .adm-ob-rounds { width: 8%; min-width: 80px; }
-  .proto-desktop-frame resource-services .adm-tbl .ung-table__tbody ung-table-column.adm-ob-status { width: 6%; }
-  .proto-desktop-frame resource-services .adm-tbl .adm-ob-act { min-width: 190px; }
-  .proto-desktop-frame resource-services .adm-tbl .adm-r-name { width: 19%; }
-  .proto-desktop-frame resource-services .adm-tbl .adm-r-where { width: 12%; }
-  .proto-desktop-frame resource-services .adm-tbl .adm-r-exec { width: 16%; }
-  .proto-desktop-frame resource-services .adm-tbl .adm-r-sched { width: 17%; }
-  .proto-desktop-frame resource-services .adm-tbl .adm-r-nc { width: 14%; }
-  .proto-desktop-frame resource-services .adm-tbl .adm-r-act { min-width: 150px; }
-}
-
-@media (max-width: 992px) {
-  .adm-grid2, .adm-grid3 { grid-template-columns: 1fr; }
-  .adm-item__h { flex-wrap: wrap; }
-  .adm-tools { margin-left: auto; }
-  .adm-toolbar { flex-wrap: wrap; }
-}
-
 /* подписи чекбоксов в формах и фильтрах — основным цветом текста (в стилях продукта они приглушены) */
 .adm-form .ung-checkbox .ung-label-text, .adm-filter2 .ung-checkbox .ung-label-text, .adm-bulk .ung-checkbox .ung-label-text { color: #282A32; }
